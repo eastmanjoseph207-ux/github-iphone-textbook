@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>GitHub on iPhone 16 — 16-Week Textbook</title>
+<style>
+  :root {
+    --ink: #1a1f2e;
+    --muted: #57606a;
+    --accent: #238636;
+    --bg: #f7f4ef;
+    --card: #ffffff;
+    --rule: #d8d2c8;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    color: var(--ink);
+    background:
+      radial-gradient(1200px 600px at 10% -10%, #e7efe8 0%, transparent 55%),
+      radial-gradient(900px 500px at 100% 0%, #efe6d8 0%, transparent 50%),
+      var(--bg);
+    line-height: 1.55;
+  }
+  .hero {
+    background: linear-gradient(160deg, #0d1117 0%, #161b22 55%, #1f3d2a 100%);
+    color: #f0f3f6;
+    padding: 4.5rem 1.25rem 3.5rem;
+  }
+  .hero-inner { max-width: 720px; margin: 0 auto; }
+  .brand {
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #3fb950;
+    margin: 0 0 1rem;
+  }
+  h1 {
+    font-size: clamp(2.2rem, 6vw, 3.4rem);
+    line-height: 1.08;
+    margin: 0 0 0.85rem;
+    font-weight: 700;
+  }
+  .hero p {
+    font-size: 1.05rem;
+    color: #c9d1d9;
+    max-width: 34rem;
+    margin: 0 0 1.5rem;
+  }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  .btn {
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+    display: inline-block;
+    text-decoration: none;
+    border-radius: 8px;
+    padding: 0.7rem 1rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+  }
+  .btn-primary { background: #238636; color: white; }
+  .btn-ghost { background: transparent; color: #f0f3f6; border: 1px solid #30363d; }
+  main { max-width: 720px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  .toc {
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    padding: 1.25rem 1.25rem 0.75rem;
+    margin-bottom: 2rem;
+  }
+  .toc h2 { margin-top: 0; font-size: 1.2rem; }
+  .week-link {
+    display: block;
+    text-decoration: none;
+    color: var(--ink);
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+    font-size: 0.92rem;
+    padding: 0.35rem 0;
+    border-bottom: 1px solid #eee;
+  }
+  .week-link:last-child { border-bottom: 0; }
+  .week {
+    padding: 1.5rem 0 2rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  .eyebrow {
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+    color: var(--accent);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    margin: 0 0 0.4rem;
+  }
+  h2 { font-size: 1.7rem; margin: 0 0 0.5rem; line-height: 1.2; }
+  h3 {
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+    font-size: 1rem;
+    margin: 1.25rem 0 0.45rem;
+  }
+  .focus { color: var(--muted); font-style: italic; margin-top: 0; }
+  ul, ol { padding-left: 1.2rem; }
+  li { margin: 0.35rem 0; }
+  .checklist li::marker { content: "☐ "; }
+  footer {
+    max-width: 720px;
+    margin: 0 auto 3rem;
+    padding: 0 1.25rem;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="brand">GitHub on iPhone 16</p>
+      <h1>16-week textbook</h1>
+      <p>A practical course for reviewing, triaging, and contributing from your phone — without fighting GitHub’s PDF viewer.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#contents">Start reading</a>
+        <a class="btn btn-ghost" href="./pdf/GitHub_on_iPhone_16_Textbook.pdf" download>Download PDF</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="toc" id="contents">
+      <h2>Contents</h2>
+      <a class="week-link" href="#week-1">01. Set Up Your Mobile GitHub Workspace</a>
+<a class="week-link" href="#week-2">02. GitHub App Navigation Fluency</a>
+<a class="week-link" href="#week-3">03. Repositories: Read, Watch, and Orient</a>
+<a class="week-link" href="#week-4">04. Issues: Triage, Label, and Reply</a>
+<a class="week-link" href="#week-5">05. Pull Requests: Open, Describe, and Track</a>
+<a class="week-link" href="#week-6">06. Code Review on a Small Screen</a>
+<a class="week-link" href="#week-7">07. Markdown, Mentions, and Mobile Writing</a>
+<a class="week-link" href="#week-8">08. Notifications Mastery</a>
+<a class="week-link" href="#week-9">09. Safari, github.dev, and Lightweight Edits</a>
+<a class="week-link" href="#week-10">10. Gists, Snippets, and Scratch Pads</a>
+<a class="week-link" href="#week-11">11. Projects, Boards, and Planning Lite</a>
+<a class="week-link" href="#week-12">12. Actions, Checks, and CI From Your Pocket</a>
+<a class="week-link" href="#week-13">13. Security Alerts and Safe Mobile Habits</a>
+<a class="week-link" href="#week-14">14. Organizations, Teams, and Collaboration Norms</a>
+<a class="week-link" href="#week-15">15. Speed Tools: Shortcuts, Widgets, and Routines</a>
+<a class="week-link" href="#week-16">16. Capstone: Ship a Full Mobile Contribution</a>
+    </section>
+    
+<section class="week" id="week-1">
+  <p class="eyebrow">Week 1</p>
+  <h2>Set Up Your Mobile GitHub Workspace</h2>
+  <p class="focus">Accounts, apps, and a clean iPhone 16 setup for daily GitHub work.</p>
+  <h3>Learning goals</h3>
+  <ul><li>Create or secure a GitHub account with 2FA (preferably a passkey or authenticator app).</li><li>Install the official GitHub iOS app and sign in with the same account.</li><li>Bookmark github.com in Safari and enable iCloud Keychain for tokens you must store.</li><li>Decide which work stays in the app vs. Safari (issues/PRs vs. longer reading).</li></ul>
+  <h3>Lessons</h3>
+  <h3>Why mobile GitHub matters</h3><p>On an iPhone 16 you can triage issues on a commute, approve small PRs between meetings, and keep notification noise under control. The goal of this course is not to replace a laptop for large code changes — it is to make review, communication, and lightweight contribution reliable from your pocket.</p><h3>Install and sign in</h3><p>Download GitHub from the App Store. Sign in with username/password, then immediately enable two-factor authentication in Settings → Password and authentication on github.com. Prefer a hardware key or passkey when available; SMS is a last resort.</p><h3>Home-screen layout</h3><p>Pin the GitHub app, Safari (for docs and the web UI), and Notes or Reminders for scratch checklists. Create an iOS Focus mode named “Code Review” that allows GitHub notifications and silences the rest while you are in a review block.</p>
+  <h3>Exercises</h3>
+  <ol><li>Enable 2FA and confirm you can still open the GitHub app.</li><li>Star three repos you care about so Week 2 has a feed to explore.</li><li>Write a one-line personal rule: what you will never merge from a phone.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checklist"><li>GitHub app installed and signed in</li><li>2FA / passkey working</li><li>Safari shortcut to github.com saved</li><li>Focus mode created (optional but recommended)</li></ul>
+</section>
+<section class="week" id="week-2">
+  <p class="eyebrow">Week 2</p>
+  <h2>GitHub App Navigation Fluency</h2>
+  <p class="focus">Learn the app chrome so you stop hunting for buttons.</p>
+  <h3>Learning goals</h3>
+  <ul><li>Use Home, Notifications, Explore, Profile, and repository tabs without hesitation.</li><li>Switch accounts or organizations if you belong to more than one.</li><li>Search for repositories, issues, and users from the app search field.</li></ul>
+  <h3>Lessons</h3>
+  <h3>The five surfaces</h3><p>Home shows activity for repos you care about. Notifications is your inbox. Explore surfaces trending work. Profile is your identity and settings entry. Inside a repo, tabs cover Code, Issues, Pull Requests, Actions (when available), and more.</p><h3>Search like a desktop user</h3><p>Type owner/name for a known repo. Use keywords plus filters in your head: language, org, or topic. Open results, then use the share sheet to copy links into Slack or Mail.</p><h3>Gesture habits</h3><p>Swipe back to leave a deep issue thread. Pull to refresh feeds. Long-press links when you want a preview instead of a full navigation jump. These small habits cut review time.</p>
+  <h3>Exercises</h3>
+  <ol><li>Open five repos from search and favorite (star) the ones you will revisit.</li><li>Find your own profile and confirm public email / bio look professional.</li><li>Practice switching between Notifications and a specific repo Issues tab.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checklist"><li>Can reach any starred repo in under 15 seconds</li><li>Can find an issue by number in a known repo</li><li>Know where org membership appears in the app</li></ul>
+</section>
+<section class="week" id="week-3">
+  <p class="eyebrow">Week 3</p>
+  <h2>Repositories: Read, Watch, and Orient</h2>
+  <p class="focus">Treat every repo like a map before you touch Issues or PRs.</p>
+  <h3>Learning goals</h3>
+  <ul><li>Read README, LICENSE, and CONTRIBUTING from the phone comfortably.</li><li>Use watch settings so you only get signal, not noise.</li><li>Identify default branch, open PR count, and recent release at a glance.</li></ul>
+  <h3>Lessons</h3>
+  <h3>First 60 seconds in a repo</h3><p>Open README and skim headings. Note the default branch name (main vs master). Check whether Issues and Discussions are enabled. Glance at the latest release tag if present. This orientation prevents commenting on abandoned or archived projects.</p><h3>Watch vs star vs fork</h3><p>Star bookmarks interest. Watch controls notification volume (participating, all activity, ignore). Fork is rarely useful on pure mobile workflows; leave forks for desktop cloning unless you are preparing a web-based edit later.</p><h3>Code browsing limits</h3><p>The app is fine for reading short files and diffs. For large trees, prefer Safari with github.dev or wait for a laptop. On iPhone 16, landscape mode plus larger Dynamic Type can make READMEs much easier — try both.</p>
+  <h3>Exercises</h3>
+  <ol><li>For one starred repo, summarize README purpose in two sentences in Notes.</li><li>Set watch to “Participating” on a busy repo and “All” on a small one you own.</li><li>Locate CONTRIBUTING.md and list the project’s preferred PR size.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checklist"><li>Can explain star vs watch</li><li>Can find default branch and open PR count</li><li>Know when to switch to Safari for reading</li></ul>
+</section>
+<section class="week" id="week-4">
+  <p class="eyebrow">Week 4</p>
+  <h2>Issues: Triage, Label, and Reply</h2>
+  <p class="focus">Run an issue inbox from your phone without creating chaos.</p>
+  <h3>Learning goals</h3>
+  <ul><li>Create a clear bug or feature issue with steps and expected behavior.</li><li>Use labels, assignees, and milestones available to you.</li><li>Reply with short, complete comments that move work forward.</li></ul>
+  <h3>Lessons</h3>
+  <h3>Write issues that survive the commute</h3><p>Title = outcome or failure, not a vague noun. Body = context, steps, expected vs actual, device/OS if relevant, and screenshots from the iPhone share sheet. Attach images before you send the comment so nothing is missing.</p><h3>Triage loop</h3><p>Process notifications oldest-first for your owned repos. For each issue: label, ask one clarifying question, or close as duplicate with a link. Avoid drive-by “+1” comments; use reactions when that is enough.</p><h3>Mobile etiquette</h3><p>If you are mid-fix and get interrupted, save drafts when the UI allows, or paste into Notes. Never submit half a stack trace. Edit your comment if you posted too early.</p>
+  <h3>Exercises</h3>
+  <ol><li>File one well-structured issue on a personal or practice repo.</li><li>Triage five notifications: respond, unsubscribe, or mark done.</li><li>Close or convert one stale issue with a polite status comment.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checklist"><li>Issue template pattern memorized</li><li>Can attach a screenshot from Photos</li><li>Can assign and label an issue you own</li></ul>
+</section>
+<section class="week" id="week-5">
+  <p class="eyebrow">Week 5</p>
+  <h2>Pull Requests: Open, Describe, and Track</h2>
+  <p class="focus">Handle the PR lifecycle you can honestly complete on mobile.</p>
+  <h3>Learning goals</h3>
+  <ul><li>Open or finish PR descriptions with summary, test plan, and risk notes.</li><li>Track checks and review state without refreshing endlessly.</li><li>Know which PRs are phone-safe to merge and which are not.</li></ul>
+  <h3>Lessons</h3>
+  <h3>Phone-safe PR work</h3><p>Good mobile tasks: polish descriptions, respond to review comments, re-request review, merge trivial docs PRs after green checks. Bad mobile tasks: rewriting large diffs, force-pushes, complex conflict resolution.</p><h3>Description quality</h3><p>Use a fixed template in Notes: Why / What / How tested / Risk / Screenshots. Paste into the PR body. Link related issues with Fixes #123 when appropriate so close-out is automatic.</p><h3>Checks and merge buttons</h3><p>Wait for required status checks. Read failing job names before pinging authors. Prefer squash merge for small repos when that is the house style. If merge is blocked, say why in a comment instead of repeatedly tapping merge.</p>
+  <h3>Exercises</h3>
+  <ol><li>Draft a PR description template in Notes and reuse it once.</li><li>Follow one open PR until checks finish; summarize status in a comment.</li><li>List three merge criteria you refuse to skip on mobile.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checklist"><li>PR template saved on device</li><li>Can interpret failing vs pending checks</li><li>Personal phone-merge policy written down</li></ul>
+</section>
+<section class="week" id="week-6">
+  <p class="eyebrow">Week 6</p>
+  <h2>Code Review on a Small Screen</h2>
+  <p class="focus">Leave high-signal review comments from the iPhone 16 display.</p>
+  <h3>Learning goals</h3>
+  <ul><li>Read a diff file-by-file and comment on exact lines.</li><li>Separate blocking vs non-blocking feedback.</li><li>Approve, request changes, or comment with clear intent.</li></ul>
+  <h3>Lessons</h3>
+  <h3>Review order</h3><p>Start with the PR description and linked issue. Skim the file list for surprise paths (lockfiles, infra, auth). Then read the core logic files. Finally skim tests and docs. On a phone, fewer files per session beats shallow skimming of everything.</p><h3>Comment craft</h3><p>Lead with the problem, then a suggested direction. Prefer examples over vague adjectives. Use “nit:” for optional nits so authors can prioritize. Batch related thoughts into one thread when possible.</p><h3>Decision hygiene</h3><p>Approve only when you would accept the risk of shipping. Request changes when correctness, security, or data loss is in play. Comment-only when you are unsure or still reading. Never approve unread diffs out of social pressure.</p>
+  <h3>Exercises</h3>
+  <ol><li>Review one docs PR and one small code PR; write at least two substantive comments total.</li><li>Convert one vague comment you drafted into a specific, actionable one.</li><li>Practice the approve / comment / request-changes decision aloud for a sample PR.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checklist"><li>Can leave an inline comment on a changed line</li><li>Can finish a review (not only single comments)</li><li>Has a personal definition of “blocking”</li></ul>
+</section>
+<section class="week" id="week-7">
+  <p class="eyebrow">Week 7</p>
+  <h2>Markdown, Mentions, and Mobile Writing</h2>
+  <p class="focus">Write GitHub-flavored Markdown cleanly from iOS keyboards.</p>
+  <h3>Learning goals</h3>
+  <ul><li>Use headings, lists, code fences, quotes, and task lists correctly.</li><li>Mention teammates and link issues/PRs without breaking formatting.</li><li>Build a personal snippet library in Notes or Text Replacements.</li></ul>
+  <h3>Lessons</h3>
+  <h3>Markdown that renders</h3><p>Fenced code blocks need language tags when useful. Leave a blank line before lists. Wrap paths and identifiers in backticks. Preview in the app when available; if not, post and immediately edit if rendering looks wrong.</p><h3>Mentions and cross-links</h3><p>@user notifies a person; @org/team notifies a team when you have permission. Use #123 for issues/PRs in-repo and owner/repo#123 across repos. Avoid megamentions.</p><h3>iOS writing aids</h3><p>Add Text Replacements for templates: ;pr → PR skeleton, ;bug → bug report skeleton. Turn on Trackpad mode on the keyboard spacebar for precise cursor moves in long comments.</p>
+  <h3>Exercises</h3>
+  <ol><li>Create three iOS text replacements for your common GitHub templates.</li><li>Write a sample issue body using task lists and a fenced stack trace.</li><li>Edit a past comment to improve Markdown readability.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checklist"><li>Text replacements installed</li><li>Comfortable with backticks and fences</li><li>Can link issues across repos</li></ul>
+</section>
+<section class="week" id="week-8">
+  <p class="eyebrow">Week 8</p>
+  <h2>Notifications Mastery</h2>
+  <p class="focus">Turn GitHub’s firehose into a manageable iPhone inbox.</p>
+  <h3>Learning goals</h3>
+  <ul><li>Configure watching and notification settings per repo.</li><li>Process the Notifications tab to zero on a schedule.</li><li>Use iOS notification settings so only important pings break Focus.</li></ul>
+  <h3>Lessons</h3>
+  <h3>Reduce at the source</h3><p>Unsubscribe from threads you only glanced at. Automate watch defaults for new repos. Prefer email off + app on, or the reverse — not both — unless you have a strict reason.</p><h3>Inbox zero ritual</h3><p>Twice a day: open Notifications, group by repo mentally, handle mentions first, then review requests, then the rest. Mark done liberally. Saved/notifications features change over time — learn the current “done” affordance and use it.</p><h3>iOS system settings</h3><p>GitHub app → Notifications: allow badges and alerts for the Code Review Focus only. Disable lock-screen previews if PR titles can be sensitive. Use Scheduled Summary for low-priority repos if you enable Focus filters.</p>
+  <h3>Exercises</h3>
+  <ol><li>Unsubscribe from ten noisy threads.</li><li>Run one full inbox-zero session and time it.</li><li>Tune iOS notification settings for GitHub under your Focus mode.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checklist"><li>Mentions never get lost</li><li>No duplicate email + push for the same events</li><li>Inbox ritual scheduled on calendar</li></ul>
+</section>
+<section class="week" id="week-9">
+  <p class="eyebrow">Week 9</p>
+  <h2>Safari, github.dev, and Lightweight Edits</h2>
+  <p class="focus">When the native app is not enough, use the browser wisely.</p>
+  <h3>Learning goals</h3>
+  <ul><li>Use Safari’s reader-friendly habits for long docs and wikis.</li><li>Understand when github.dev / web editor helps on iPadOS vs iPhone.</li><li>Make tiny web commits without breaking branch rules.</li></ul>
+  <h3>Lessons</h3>
+  <h3>App vs Safari</h3><p>App wins for notifications, triage, and most reviews. Safari wins for settings pages, complex project boards, long wiki reading, and features the app has not shipped yet. Keep both signed in.</p><h3>Tiny web edits</h3><p>The pencil/edit flow on github.com can fix a typo on main if you have rights — but prefer a branch + PR even for one-liners in shared repos. On iPhone, editing large files in the web UI is painful; keep changes tiny.</p><h3>Desktop-class browser tricks</h3><p>Request Desktop Website only when a page is broken in mobile layout. Use tab groups named by repo. Save important settings URLs to Favorites.</p>
+  <h3>Exercises</h3>
+  <ol><li>Fix a typo via web UI on a personal repo using a branch + PR.</li><li>Create a Safari Tab Group for your top three work repos.</li><li>Compare the same PR in app vs Safari; note three UI differences.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checklist"><li>Know when to jump to Safari</li><li>Can open a PR from a web edit</li><li>Tab group or favorites set up</li></ul>
+</section>
+<section class="week" id="week-10">
+  <p class="eyebrow">Week 10</p>
+  <h2>Gists, Snippets, and Scratch Pads</h2>
+  <p class="focus">Capture and share small pieces of text without a full repo ceremony.</p>
+  <h3>Learning goals</h3>
+  <ul><li>Create public and secret gists from the phone.</li><li>Know when a gist is wrong (secrets, large binaries, real projects).</li><li>Organize personal snippets for reuse in issues and reviews.</li></ul>
+  <h3>Lessons</h3>
+  <h3>Gist roles</h3><p>Gists are perfect for sharing a config fragment, a log excerpt, or a sample Markdown table. They are not backups for private keys, production dumps, or full applications.</p><h3>Secret is not private enough</h3><p>“Secret” gists are unlisted, not access-controlled like private repos. Never put tokens, customer data, or credentials in a gist. When in doubt, use a private repo or a password manager note.</p><h3>Reuse</h3><p>Keep a personal “toolbox” repo or a Notes folder mirroring your best gist patterns so you can paste faster during reviews.</p>
+  <h3>Exercises</h3>
+  <ol><li>Create one secret gist with a Markdown template (no sensitive data).</li><li>Create one public gist that helps a teammate (e.g., PR checklist).</li><li>Delete or revise an old gist that should not stay public.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checklist"><li>Can create a gist on mobile</li><li>Understands secret ≠ private</li><li>Has a personal snippet store</li></ul>
+</section>
+<section class="week" id="week-11">
+  <p class="eyebrow">Week 11</p>
+  <h2>Projects, Boards, and Planning Lite</h2>
+  <p class="focus">Move cards and track status without needing a desktop planner day.</p>
+  <h3>Learning goals</h3>
+  <ul><li>Open GitHub Projects and update item status from Safari or the app.</li><li>Link issues/PRs to project fields your team uses.</li><li>Run a 15-minute mobile standup update for your own items.</li></ul>
+  <h3>Lessons</h3>
+  <h3>Projects on a phone</h3><p>Expect denser UI. Filter to “assigned to me.” Update Status and Priority fields only — leave wide board design for desktop. If the app lacks a control, fall back to Safari.</p><h3>Issue-linked planning</h3><p>Every card should point at an issue or PR. Comments about status belong on the issue so history stays searchable. Use project fields for workflow state, not long prose.</p><h3>Personal kanban</h3><p>Even solo, a three-column board (Todo / Doing / Done) on a private repo keeps mobile sessions focused. Cap Doing at three items.</p>
+  <h3>Exercises</h3>
+  <ol><li>Update status on five items assigned to you.</li><li>Create a personal project with a WIP limit of three.</li><li>Add a missing issue link to one orphan card.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checklist"><li>Can filter project to self</li><li>Can change status fields</li><li>WIP limit defined</li></ul>
+</section>
+<section class="week" id="week-12">
+  <p class="eyebrow">Week 12</p>
+  <h2>Actions, Checks, and CI From Your Pocket</h2>
+  <p class="focus">Read CI results well enough to unblock teammates remotely.</p>
+  <h3>Learning goals</h3>
+  <ul><li>Open a workflow run and identify the failing job.</li><li>Rerun failed jobs when that is the right call.</li><li>Know when to stop and hand off to someone with logs on a large screen.</li></ul>
+  <h3>Lessons</h3>
+  <h3>Reading a red X</h3><p>Open the PR Checks tab, tap the failing workflow, find the first failed step, and read the error snippet. Distinguish flaky network tests from real compile errors before you ask for a rerun.</p><h3>Reruns and permissions</h3><p>Rerun failed jobs only if you understand why it might pass next time. Do not rerun to hide flakes forever — open an issue. Confirm you have Actions permissions before promising help.</p><h3>Mobile limits</h3><p>Multi-thousand-line logs are hostile on a phone. Copy the error cluster into a comment or gist, then continue on a desktop if needed. Still valuable: you can unblock “is CI red?” questions in seconds.</p>
+  <h3>Exercises</h3>
+  <ol><li>Diagnose one failing workflow and write a three-bullet summary.</li><li>Rerun a failed job on a personal repo intentionally.</li><li>Document your team’s flake policy in a Note.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checklist"><li>Can open logs for a failed job</li><li>Knows when reruns are appropriate</li><li>Has a handoff phrase for desktop-needed failures</li></ul>
+</section>
+<section class="week" id="week-13">
+  <p class="eyebrow">Week 13</p>
+  <h2>Security Alerts and Safe Mobile Habits</h2>
+  <p class="focus">Respond to Dependabot and secret-scanning signals without leaking more risk.</p>
+  <h3>Learning goals</h3>
+  <ul><li>Triage Dependabot PRs that are safe to merge on mobile.</li><li>React correctly to secret scanning alerts (rotate, do not paste secrets).</li><li>Harden the phone: screen lock, app privacy, and token hygiene.</li></ul>
+  <h3>Lessons</h3>
+  <h3>Dependabot triage</h3><p>Read the advisory summary and the diff. Patch updates with green CI in app dependencies are often phone-mergeable. Major upgrades and auth-related packages deserve desktop review.</p><h3>Secrets discipline</h3><p>If GitHub warns about a secret, rotate it immediately from a secure device. Never repost the secret in an issue. Check whether the leak is in git history and follow your org’s incident steps.</p><h3>iPhone hardening</h3><p>Use a strong device passcode / Face ID. Keep the GitHub app updated. Avoid third-party clients that ask for broad PATs. Prefer fine-grained tokens with short TTL when automation is required — store them in a password manager, not Screenshots or Notes.</p>
+  <h3>Exercises</h3>
+  <ol><li>Review one Dependabot PR and decide merge vs wait (write why).</li><li>Audit Notes/Screenshots for accidental tokens and remove any.</li><li>Verify Face ID / passcode settings on the iPhone 16.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checklist"><li>Dependabot decision rubric written</li><li>No secrets living in Screenshots</li><li>GitHub app up to date</li></ul>
+</section>
+<section class="week" id="week-14">
+  <p class="eyebrow">Week 14</p>
+  <h2>Organizations, Teams, and Collaboration Norms</h2>
+  <p class="focus">Operate politely and correctly inside org permissions from mobile.</p>
+  <h3>Learning goals</h3>
+  <ul><li>Understand your org role limits (read, triage, write, maintain, admin).</li><li>Route reviews to the right team without spamming everyone.</li><li>Follow CODEOWNERS and branch-protection realities.</li></ul>
+  <h3>Lessons</h3>
+  <h3>Permission awareness</h3><p>If a button is missing, you may lack permission — not a bug. Do not chase elevated access casually. Triage permission is often enough for issue hygiene; write is required for merges.</p><h3>Team mentions</h3><p>Use team review requests when CODEOWNERS does not auto-assign. Prefer the smallest team that can approve. On mobile, double-check the team slug before sending.</p><h3>Branch protection</h3><p>Protected branches will block your merge even if the UI tempts you. Read the blocking reason: missing review, outdated branch, or required conversation resolution.</p>
+  <h3>Exercises</h3>
+  <ol><li>List your orgs and your role in each (from Settings / membership pages).</li><li>Request a review from the correct team on a practice PR.</li><li>Find CODEOWNERS for a repo you use and note who owns your area.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checklist"><li>Knows own permission level per org</li><li>Can request team review</li><li>Can explain a branch-protection block</li></ul>
+</section>
+<section class="week" id="week-15">
+  <p class="eyebrow">Week 15</p>
+  <h2>Speed Tools: Shortcuts, Widgets, and Routines</h2>
+  <p class="focus">Shave friction off daily GitHub mobile loops.</p>
+  <h3>Learning goals</h3>
+  <ul><li>Build at least one iOS Shortcut for a GitHub URL or template workflow.</li><li>Place useful widgets or Focus filters for review time.</li><li>Define a 25-minute mobile review routine you can repeat.</li></ul>
+  <h3>Lessons</h3>
+  <h3>Shortcuts ideas</h3><p>Open Notifications. Open “review requests for me” search URL. Paste PR template into clipboard. Log a completed review in Reminders. Keep Shortcuts simple — reliability beats cleverness.</p><h3>Timeboxing</h3><p>A strong routine: 5 minutes inbox, 15 minutes one PR review, 5 minutes issue replies. Stop when the timer ends. Mobile work expands to fill anxiety; containers keep it healthy.</p><h3>Battery and network</h3><p>Large diff views and video assets burn battery. On Low Power Mode, finish comments before browsing Explore. Prefer Wi-Fi for image-heavy issue threads.</p>
+  <h3>Exercises</h3>
+  <ol><li>Create one Shortcut that opens your review-request queue.</li><li>Run the 25-minute routine three weekdays in a row.</li><li>Remove one low-value home-screen distraction during Focus.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checklist"><li>Shortcut working from Home Screen</li><li>Routine written and timed</li><li>Focus mode still tuned from Week 1</li></ul>
+</section>
+<section class="week" id="week-16">
+  <p class="eyebrow">Week 16</p>
+  <h2>Capstone: Ship a Full Mobile Contribution</h2>
+  <p class="focus">Combine the whole course in one real contribution thread.</p>
+  <h3>Learning goals</h3>
+  <ul><li>Complete an end-to-end loop: issue → branch/PR (web or prior desktop push) → review responses → merge or handoff.</li><li>Produce a short retrospective of what is phone-viable for you.</li><li>Set a sustainable ongoing mobile GitHub habit.</li></ul>
+  <h3>Lessons</h3>
+  <h3>Capstone options</h3><p>A: docs fix PR on an open-source repo. B: full triage shift on a repo you maintain. C: review three external PRs with polished feedback. Pick one and finish it — completion matters more than ambition.</p><h3>Evidence of done</h3><p>Save links: issue, PR, final merge commit or decision comment. Screenshot green checks if useful for your portfolio, but redact private org names if needed.</p><h3>Keep the habit</h3><p>After the course: two mobile sessions per weekday max, inbox zero once daily, and a hard rule that large refactors wait for a keyboard. The iPhone 16 is a force multiplier for collaboration — not a tiny laptop.</p>
+  <h3>Exercises</h3>
+  <ol><li>Complete your chosen capstone path and file the links in Notes.</li><li>Write a 10-line retrospective: what stayed hard on mobile?</li><li>Schedule recurring calendar blocks for the routine from Week 15.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checklist"><li>Capstone links saved</li><li>Retrospective written</li><li>Ongoing calendar habit scheduled</li></ul>
+</section>
+  </main>
+  <footer>
+    Open this page in Safari on your iPhone. Use Download PDF if you want the printable file.
+  </footer>
+</body>
+</html>
