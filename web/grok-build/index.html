@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Grok Build Textbook Manual</title>
+<style>
+  :root {
+    --ink: #1c1917;
+    --muted: #57534e;
+    --accent: #1e3a5f;
+    --gold: #9a3412;
+    --bg: #f6f3ee;
+    --card: #fffdf9;
+    --rule: #e7e0d6;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+    color: var(--ink);
+    background:
+      radial-gradient(900px 420px at 0% -10%, #efe4d4 0%, transparent 60%),
+      radial-gradient(800px 480px at 100% 0%, #e4ebf2 0%, transparent 55%),
+      var(--bg);
+    line-height: 1.55;
+  }
+  .hero {
+    background: linear-gradient(165deg, #14283f 0%, #1e3a5f 58%, #3f2a22 100%);
+    color: #f8f4ee;
+    padding: 4.2rem 1.25rem 3.2rem;
+  }
+  .wrap { max-width: 740px; margin: 0 auto; }
+  .brand {
+    font-family: ui-sans-serif, system-ui, sans-serif;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #fdba74;
+    font-size: 0.78rem;
+    margin: 0 0 0.9rem;
+  }
+  h1 {
+    font-size: clamp(2.3rem, 6vw, 3.5rem);
+    line-height: 1.05;
+    margin: 0 0 0.8rem;
+  }
+  .hero p { color: #e7e5e4; max-width: 38rem; margin: 0 0 1.4rem; }
+  .cta { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+  .btn {
+    font-family: ui-sans-serif, system-ui, sans-serif;
+    text-decoration: none;
+    border-radius: 8px;
+    padding: 0.7rem 1rem;
+    font-weight: 650;
+    font-size: 0.95rem;
+  }
+  .btn-primary { background: #fdba74; color: #1c1917; }
+  .btn-ghost { color: #f8f4ee; border: 1px solid #7c93ad; }
+  main { padding: 2rem 1.25rem 4rem; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    padding: 1.2rem 1.25rem 0.6rem;
+    margin-bottom: 1.5rem;
+  }
+  .toc a {
+    display: flex;
+    gap: 0.7rem;
+    text-decoration: none;
+    color: var(--ink);
+    font-family: ui-sans-serif, system-ui, sans-serif;
+    font-size: 0.95rem;
+    padding: 0.35rem 0;
+  }
+  .toc a span {
+    color: var(--gold);
+    font-variant-numeric: tabular-nums;
+    min-width: 1.6rem;
+  }
+  .toc-part {
+    font-family: ui-sans-serif, system-ui, sans-serif;
+    color: var(--gold);
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin: 1rem 0 0.2rem;
+  }
+  .chapter {
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    padding: 1.3rem 1.25rem 0.4rem;
+    margin: 0 0 1rem;
+  }
+  .eyebrow {
+    font-family: ui-sans-serif, system-ui, sans-serif;
+    color: var(--gold);
+    font-size: 0.78rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin: 0;
+  }
+  h2 { font-size: 1.7rem; line-height: 1.2; margin: 0.2rem 0 0.4rem; }
+  h2 span { display: block; font-size: 0.85rem; color: var(--muted); font-weight: 600; }
+  h3 {
+    font-family: ui-sans-serif, system-ui, sans-serif;
+    font-size: 1rem;
+    margin: 1.1rem 0 0.35rem;
+  }
+  .focus { color: var(--muted); margin-top: 0; }
+  pre {
+    background: #f5f5f4;
+    border-radius: 8px;
+    padding: 0.8rem 0.9rem;
+    white-space: pre-wrap;
+    font-size: 0.86rem;
+    line-height: 1.45;
+  }
+  .checks li { list-style: square; }
+  footer {
+    max-width: 740px;
+    margin: 0 auto;
+    padding: 0 1.25rem 3rem;
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="brand">Practical course</p>
+    <h1>Grok Build Textbook Manual</h1>
+    <p>Twelve chapters on the desktop app, the grok terminal, and cloud agents. Read a chapter, then do the practice.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="#contents">Start reading</a>
+      <a class="btn btn-ghost" href="pdf/Grok_Build_Textbook_Manual.pdf">Download the PDF</a>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <section class="card" id="how-to-use">
+      <h2>How to use this manual</h2>
+      <p>Each chapter has goals, lessons, prompts you can paste, practice, and an exit checklist. Do the practice on a repository you are allowed to change. Use a scratch branch.</p>
+      <p>This is an original teaching manual, not an official xAI document. When a screen does not match, follow the <a href="https://docs.grok.com/build">Grok Build docs</a>.</p>
+      <h3>Six sittings</h3>
+      <ol><li>Sitting 1. Chapters 1–3. Install, map a repo, ship one tiny change.</li><li>Sitting 2. Chapters 4–6. Pick modes, rewrite a prompt, restore a checkpoint.</li><li>Sitting 3. Chapters 7–8. Add AGENTS.md or one rule, and outline one skill.</li><li>Sitting 4. Chapter 9. Do a full task in the grok terminal, including one headless run.</li><li>Sitting 5. Chapters 10–11. Confirm the cloud environment, then start one agent from a comment or the web.</li><li>Sitting 6. Chapter 12. Repeat Explain, Fix, Build, and Review on a repo you care about.</li></ol>
+    </section>
+    <nav class="card toc" id="contents">
+      <h2>Contents</h2>
+      <p class='toc-part'>Part I · Get set up</p><a href='#chapter-1'><span>01</span> What Grok Build is</a><a href='#chapter-2'><span>02</span> Install and sign in</a><a href='#chapter-3'><span>03</span> Your first useful change</a><p class='toc-part'>Part II · Steer the work</p><a href='#chapter-4'><span>04</span> Choose a mode</a><a href='#chapter-5'><span>05</span> Write a task the agent can finish</a><a href='#chapter-6'><span>06</span> Review, roll back, and keep Git</a><p class='toc-part'>Part III · Teach your project</p><a href='#chapter-7'><span>07</span> Rules and AGENTS.md</a><a href='#chapter-8'><span>08</span> Skills and extra context</a><p class='toc-part'>Part IV · Other surfaces</p><a href='#chapter-9'><span>09</span> Work in the terminal</a><a href='#chapter-10'><span>10</span> Cloud agents</a><a href='#chapter-11'><span>11</span> Start work from where you already are</a><p class='toc-part'>Part V · Practice</p><a href='#chapter-12'><span>12</span> Four workflows you can repeat</a><a href='#appendix'><span>A</span> Shortcuts, prompts, and recovery</a>
+    </nav>
+    
+<section class="chapter" id="chapter-1">
+  <p class="eyebrow">Part I · Get set up</p>
+  <h2><span>Chapter 1</span> What Grok Build is</h2>
+  <p class="focus">One agent, three places you can run it.</p>
+  <h3>Goals</h3>
+  <ul><li>Name the three surfaces: the desktop Agents Window, the grok terminal, and cloud agents.</li><li>Describe what the agent does on a task: read the project, use tools, edit, and hand the result back.</li><li>Decide which surface fits a task you have this week.</li></ul>
+  <h3>A coding agent, not a chat box</h3><p>Grok Build takes a task in plain language and works through it. It searches the project, reads files, edits code, runs commands, and can check a running app. You stay responsible for the result. The useful habit is to name the outcome you want, then review the change the way you would review a teammate&#x27;s pull request.</p><h3>Three surfaces, one job</h3><p>The Agents Window is the desktop app: an editor with the agent beside the code. The terminal UI is the grok command in a project folder, including headless runs for scripts. Cloud agents run on their own virtual machine, clone the repo, test the change, and open a pull request. You can start those from the desktop app, the web app, the iOS app, Slack, GitHub, Bitbucket, Linear, or the API. Android can install the web app as a Chrome progressive web app.</p><h3>What &#x27;done&#x27; looks like</h3><p>A finished task has a diff you can read, a check you can trust (tests, the typechecker, or a click-through), and a sentence that says what changed. On your machine, that lands in the open files. In the cloud, it lands on a branch and a pull request, often with screenshots or a short video. If you cannot tell whether it worked, the task is not finished yet.</p>
+  
+  <h3>Practice</h3>
+  <ol><li>Write one sentence: which surface you will use first, and why.</li><li>List two tasks you will keep on your own machine and one you would hand to a cloud agent.</li><li>Write your personal definition of done for a small documentation change.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checks"><li>Can name the desktop app, the grok command, and cloud agents</li><li>Can say what the agent is allowed to change</li><li>Have a one-line definition of done</li></ul>
+</section>
+<section class="chapter" id="chapter-2">
+  <p class="eyebrow">Part I · Get set up</p>
+  <h2><span>Chapter 2</span> Install and sign in</h2>
+  <p class="focus">Get both the desktop app and the terminal command working.</p>
+  <h3>Goals</h3>
+  <ul><li>Install the Agents Window and sign in.</li><li>Install the grok command and sign in from a terminal.</li><li>Know the sign-in path for SSH and for scripts.</li></ul>
+  <h3>Desktop app</h3><p>Download Grok Build for your system from the docs download page, install it, and sign in the first time it opens. On a Mac, drag the app into Applications. On Windows, run the installer. On Linux, prefer the apt or dnf package when it is offered; an AppImage is the portable fallback. Then use File, then Open Folder, and choose a real project. An empty window teaches you nothing.</p><h3>The grok command</h3><p>On macOS, Linux, or WSL, install with curl -fsSL https://x.ai/cli/unified/install.sh | bash. On Windows PowerShell, use irm https://x.ai/cli/unified/install.ps1 | iex. Open a new terminal, cd into a project, and run grok. The first launch opens a browser to sign in. If the shell cannot find grok, you are still in the old terminal session. Update later with grok update. The terminal needs macOS or glibc Linux; Alpine and other musl systems are not supported. On Windows, use PowerShell or WSL.</p><h3>When there is no browser</h3><p>On your own machine, grok is enough. Over SSH, sign in with grok login --device-auth and approve the device code. In CI or a script, set the XAI_API_KEY environment variable instead of trying to open a browser. Treat that key like any other secret: put it in the CI secret store, not in the repo.</p>
+  <h3>Prompts to paste</h3><pre>Explain this repo.</pre>
+  <h3>Practice</h3>
+  <ol><li>Install one surface you do not already use.</li><li>Sign in and run the prompt above in a project you know well.</li><li>If you use SSH, complete device login once and confirm a second session stays signed in.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checks"><li>Desktop app opens a local folder</li><li>grok starts inside a project folder</li><li>You know where an API key would live for a script</li></ul>
+</section>
+<section class="chapter" id="chapter-3">
+  <p class="eyebrow">Part I · Get set up</p>
+  <h2><span>Chapter 3</span> Your first useful change</h2>
+  <p class="focus">Explain the repo, pick a small edit, and review it.</p>
+  <h3>Goals</h3>
+  <ul><li>Open the agent and ask for a map of the codebase.</li><li>Choose one low-risk change and have the agent make it.</li><li>Read the diff before you keep it.</li></ul>
+  <h3>Open the agent</h3><p>In the desktop app, press Cmd+I on a Mac or Ctrl+I on Windows and Linux. Ask for a map before you ask for an edit. A good first prompt is below. The agent should name entry points and the files you ought to read. If the summary is vague, point at the README or the main file with @ and ask again. In the terminal, the same sentence works at the grok prompt.</p><h3>Make one small edit</h3><p>After you trust the map, ask for three small, safe improvements and tell it to wait. Pick one. Good first edits are copy, a broken link, a missing empty state, or a test for behavior that already exists. Say what &#x27;correct&#x27; looks like. Press Stop if it wanders into a rewrite you did not ask for, then restate the smaller task.</p><h3>Watch the diff</h3><p>Edits show up as they happen. Read them. Then ask the agent to run the checks the project already has: tests, the typechecker, lint, or a local build. You are teaching yourself the loop you will use on every larger task: ask, watch, verify, keep or undo.</p>
+  <h3>Prompts to paste</h3><pre>Explain this codebase. Point me to the main entry points, key modules, and anything I should read before making changes.</pre><pre>Suggest three small, safe improvements. Explain the tradeoff of each and wait for me to choose one.</pre>
+  <h3>Practice</h3>
+  <ol><li>Get a codebase summary you could repeat to a teammate in under a minute.</li><li>Accept one of the three suggestions and reject the other two out loud.</li><li>Run one existing check after the edit and write down the command.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checks"><li>Can open the agent with the keyboard</li><li>Have a written map of one repo</li><li>Have reviewed one agent diff from start to end</li></ul>
+</section>
+<section class="chapter" id="chapter-4">
+  <p class="eyebrow">Part II · Steer the work</p>
+  <h2><span>Chapter 4</span> Choose a mode</h2>
+  <p class="focus">Agent, Ask, Plan, and Debug do different jobs.</p>
+  <h3>Goals</h3>
+  <ul><li>Match a task to Agent, Ask, Plan, or Debug.</li><li>Switch modes from the picker or with Shift+Tab.</li><li>Know when a mode change starts a fresh context.</li></ul>
+  <h3>Four modes</h3><p>Agent is the default. It can edit files, build features, refactor, and fix bugs. Ask is read-only: use it to understand a design without touching files. Plan researches the codebase, asks questions, and writes a plan you approve before implementation. Debug is for bugs you can reproduce but cannot see from reading: race conditions, leaks, and regressions. It forms hypotheses, adds logs, asks you to reproduce the bug, then makes a small fix and removes the instrumentation.</p><h3>How to switch</h3><p>Use the mode picker in the agent panel, or press Shift+Tab. In the Agents Window, each mode has its own context, so switching starts a fresh context. Pick the mode before you paste the long bug report. Start a new chat when you start a new task. Rules still apply in every mode.</p><h3>Plan, then build</h3><p>Use Plan when there is more than one reasonable design, when many files will change, or when you want to approve the approach. Skip it for a rename, a typo, or a bug with an obvious line. On the desktop, the plan is saved in your home directory; use Save to workspace if the team should keep it. In the terminal, /plan or Shift+Tab enters Plan mode. Only Markdown may be edited until you approve. On the approval screen, a approves, s asks for changes, c comments on a line, and q quits. Auto-approve does not skip that review. The shell can still write files, so read commands while a plan is open.</p>
+  <h3>Prompts to paste</h3><pre>Add a dark-mode toggle to Settings. It should persist across reloads and follow the system theme on first visit. Plan the approach and wait for approval before editing other files.</pre>
+  <h3>Practice</h3>
+  <ol><li>Take one real bug and decide: Agent, Ask, Plan, or Debug. Write the reason in one line.</li><li>Run Ask on a module you find confusing and stop when you can sketch it.</li><li>If a task spans several files, start in Plan and edit the plan before you approve it.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checks"><li>Can pick a mode without guessing</li><li>Know Shift+Tab and the mode picker</li><li>Have approved or rejected one plan</li></ul>
+</section>
+<section class="chapter" id="chapter-5">
+  <p class="eyebrow">Part II · Steer the work</p>
+  <h2><span>Chapter 5</span> Write a task the agent can finish</h2>
+  <p class="focus">Outcome, location, constraints, and a check.</p>
+  <h3>Goals</h3>
+  <ul><li>Include outcome, place, constraints, and how to verify in every task.</li><li>Point at files with @ and at a selection with the keyboard.</li><li>Paste real errors instead of describing them from memory.</li></ul>
+  <h3>The four-part task</h3><p>A weak prompt says &#x27;clean this up.&#x27; A finishable prompt says what should be true when you are done, which screen or module is in scope, what must not change, and which command or click proves it. One task per chat. If you need a second feature, start a new chat so the first diff stays reviewable.</p><h3>Point at the code</h3><p>Type @ and choose a file or folder, such as @src/components/. The agent can search on its own, but a pointer saves a wrong turn. Select code and press Cmd+L or Cmd+K on a Mac, or Ctrl+L or Ctrl+K on Windows and Linux, to drop those lines into the agent input. Paste the stack trace. Name the expected behavior next to the actual behavior.</p><h3>Constraints are part of the task</h3><p>Say &#x27;match the existing button component,&#x27; &#x27;do not add a dependency,&#x27; or &#x27;leave the public API unchanged&#x27; when that is what you mean. Say &#x27;wait for me to choose&#x27; when you want options. The agent can also search earlier conversations when it needs something you discussed before. You do not have to remember which chat that was.</p>
+  <h3>Prompts to paste</h3><pre>The settings page throws TypeError: Cannot read properties of undefined (reading &#x27;profile&#x27;) for a signed-out visitor. Expected: a sign-in prompt, not a crash. Find the cause, fix it, and run the existing tests.</pre>
+  <h3>Practice</h3>
+  <ol><li>Rewrite a vague request you have made before into the four-part shape.</li><li>Attach one file with @ and one selection with the keyboard.</li><li>Give a task that says &#x27;do not edit yet&#x27; and confirm the agent waits.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checks"><li>Every task you send has a check</li><li>You can attach a file and a selection</li><li>You keep one task in one chat</li></ul>
+</section>
+<section class="chapter" id="chapter-6">
+  <p class="eyebrow">Part II · Steer the work</p>
+  <h2><span>Chapter 6</span> Review, roll back, and keep Git</h2>
+  <p class="focus">The diff is the product. Checkpoints are a local undo.</p>
+  <h3>Goals</h3>
+  <ul><li>Review an agent diff the way you review a teammate&#x27;s change.</li><li>Restore a checkpoint without confusing it with Git.</li><li>Re-run the project&#x27;s own checks before you keep the work.</li></ul>
+  <h3>Read before you keep</h3><p>The agent applies edits as it works. Scroll the diff. Look for surprise files: lockfiles, config, auth, and migrations. Ask it to explain any hunk you do not understand. The desktop app can also run Find Issues over the edits and flag problems before you commit. If the change is wrong, say what is wrong. A precise follow-up beats a stack of &#x27;try again.&#x27;</p><h3>Checkpoints undo files, not the chat</h3><p>The agent snapshots the codebase before large edits. Hover an earlier message and use Restore Checkpoint to put files back as they were at that point. You can preview a checkpoint from the timeline first. Restoring does not delete messages. To shorten the conversation, fork the chat from an earlier message. Checkpoints live on the machine and are separate from Git. Use them to undo an agent detour. Use Git for anything you need to keep.</p><h3>Verify, then commit yourself</h3><p>Ask for the tests, lint, or build the repo already documents. Read the output. Commit when you would commit a human change, with a message that says why. Do not treat a green agent sentence as a test run. If you are in a cloud agent, the handoff is a branch and a pull request. Read that diff too.</p>
+  <h3>Prompts to paste</h3><pre>Review the uncommitted diff. List bugs, missing tests, and anything unsafe to merge. Do not edit files.</pre>
+  <h3>Practice</h3>
+  <ol><li>Restore one checkpoint on a scratch change, then confirm the files reverted.</li><li>Find one hunk you would not merge and say why.</li><li>Commit one accepted change with your own message, or discard it on purpose.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checks"><li>Can restore a checkpoint</li><li>Know checkpoints are not Git history</li><li>Ran one project check and read the result</li></ul>
+</section>
+<section class="chapter" id="chapter-7">
+  <p class="eyebrow">Part III · Teach your project</p>
+  <h2><span>Chapter 7</span> Rules and AGENTS.md</h2>
+  <p class="focus">Put standing instructions where every new chat can see them.</p>
+  <h3>Goals</h3>
+  <ul><li>Choose user rules, team rules, project rules, or AGENTS.md for a given instruction.</li><li>Write a short rule that would have prevented a repeated mistake.</li><li>Know which files each surface actually reads.</li></ul>
+  <h3>Rules exist because chats forget</h3><p>A new conversation does not remember the last one. Rules are instructions included at the start of the context. User rules live in Customize, then Rules, and follow you across projects. Use them for how you like to work. Team rules, on Team and Enterprise plans, are managed in the dashboard. They apply across repos. Precedence when guidance conflicts is team, then project, then user. An admin can enforce a team rule so members cannot turn it off. Project rules and AGENTS.md belong in Git so the whole team shares them.</p><h3>Project rules in the Agents Window</h3><p>Put .mdc files in .cursor/rules. A plain .md file in that folder is ignored by the desktop rules system. Four types come from the frontmatter. alwaysApply: true includes the rule every chat. A glob with alwaysApply: false attaches the rule when a matching file is in context. A description with alwaysApply: false lets the agent pull the rule in when it is relevant. With neither a glob nor a description, the rule applies only when you @-mention it. Create one with /create-rule, or from Customize. Keep a rule under a few hundred lines, with concrete examples. Add a rule when the same mistake happens twice, not before.</p><h3>AGENTS.md is the shared path</h3><p>AGENTS.md is plain Markdown in the repo root or in a subdirectory. Both the desktop app and the terminal read it. Nested files apply to that directory and its children, and the closer file wins on a conflict. Use it for build commands, test commands, and architecture notes the agent cannot guess. The terminal does not read .mdc files. It does read every *.md file in .grok/rules/, and plain *.md files dropped in .cursor/rules/ or .claude/rules/. If a rule must work on both surfaces, put it in AGENTS.md or keep a Markdown copy under .grok/rules/. Rules do not change Tab completions.</p>
+  <h3>Prompts to paste</h3><pre>Add an AGENTS.md that states how to install dependencies, how to run tests, and two conventions this repo already follows. Quote the conventions from the code. Do not invent new style rules.</pre>
+  <h3>Practice</h3>
+  <ol><li>Write one user rule in a sentence, such as how comments should sound.</li><li>Add one always-on project instruction that names the test command.</li><li>Point a file-scoped rule at a single directory you care about.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checks"><li>Know the four project-rule types</li><li>Have one instruction checked into the repo</li><li>Know .mdc and AGENTS.md are not the same mechanism</li></ul>
+</section>
+<section class="chapter" id="chapter-8">
+  <p class="eyebrow">Part III · Teach your project</p>
+  <h2><span>Chapter 8</span> Skills and extra context</h2>
+  <p class="focus">Teach a procedure once, and attach it when the task needs it.</p>
+  <h3>Goals</h3>
+  <ul><li>Explain how a skill differs from a rule.</li><li>Put a skill where the surface you use can find it.</li><li>Invoke a skill for one message, or keep it for a session.</li></ul>
+  <h3>Skills are procedures</h3><p>A rule is standing guidance. A skill is a folder the agent can load when the task matches: a SKILL.md plus optional scripts, templates, and references. The agent sees the skill names and descriptions and pulls in the details when they matter, which keeps unused instructions out of the prompt. You can also type / and choose the skill. That attaches it to one message. To keep it for the whole session, use it as a custom mode: Option+Enter on a Mac, or Alt+Enter on Windows.</p><h3>Where skills live</h3><p>The desktop app discovers project skills in .agents/skills/ and .cursor/skills/, and personal skills in ~/.agents/skills/ and ~/.cursor/skills/. The terminal looks in .grok/skills/ and ~/.grok/skills/, and also reads ~/.agents/skills/. That home folder is the one both surfaces share. Commit a project skill when the procedure belongs to the repo, such as how to debug one service. Keep a personal skill on your machine when it is only your workflow.</p><h3>What to put in them</h3><p>Write the steps a new teammate would need: which command starts the app, which URL to open, which fixture to load, when not to use the skill. Point at files instead of pasting the whole codebase. Do not paste a style guide the linter already enforces. On cloud agents, skills and AGENTS.md matter even more, because the machine has no memory of how you usually run the app. Tell it how to test, or it will stop at a diff you cannot trust.</p>
+  
+  <h3>Practice</h3>
+  <ol><li>Find one repeated procedure in your work and outline it as five steps.</li><li>Save that procedure as a skill in the directory for the surface you use.</li><li>Invoke it once with / and once by describing a task that should trigger it.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checks"><li>Can tell a skill from a rule</li><li>Know the shared path ~/.agents/skills/</li><li>Have invoked one skill with /</li></ul>
+</section>
+<section class="chapter" id="chapter-9">
+  <p class="eyebrow">Part IV · Other surfaces</p>
+  <h2><span>Chapter 9</span> Work in the terminal</h2>
+  <p class="focus">The same agent, without leaving the shell.</p>
+  <h3>Goals</h3>
+  <ul><li>Start grok, ask a question, and point at a file.</li><li>Use the mode keys and the plan-approval keys.</li><li>Run one headless prompt with grok -p.</li></ul>
+  <h3>A session</h3><p>From the project root, run grok. Ask it to explain the repo, then point at a file with @. The transcript shows the files it reads. Shift+Tab cycles modes. Ctrl+. opens the shortcut list. Ctrl+R resumes a session, Ctrl+W starts a new worktree, and Ctrl+Q quits. /usage shows credit usage. /feedback sends product feedback. If a task looks ambiguous, the agent may enter Plan mode on its own. That is not a permission prompt. Leave with Shift+Tab when idle, or q on the approval screen.</p><h3>Plans, tools, and MCP</h3><p>Reopen a saved plan with /view-plan. Approve only when the steps match the change you want. MCP servers you add sit beside the built-in tools. grok mcp list shows them, and grok mcp doctor checks that they connect. A tool the agent cannot reach is a tool it will invent a workaround for, so connect the issue tracker or docs search you actually want it to use.</p><h3>Scripts and CI</h3><p>grok -p &quot;Explain this codebase&quot; runs without the interactive UI. Add --output-format streaming-json when another program needs to read the stream. Keep headless prompts as specific as chat prompts, and point them at a checkout that already has dependencies installed. Authenticate with XAI_API_KEY. Do not put the key in the command line of a shared script if your process list is visible to other users; export it from the secret store instead.</p>
+  <h3>Prompts to paste</h3><pre>@README.md Walk me through this file.</pre>
+  <h3>Practice</h3>
+  <ol><li>Complete one explain-and-edit loop entirely in grok.</li><li>Open the shortcut list with Ctrl+. and try resume.</li><li>Run one grok -p prompt and read the output in the terminal.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checks"><li>Can start and quit grok</li><li>Can approve or quit a plan from the keyboard</li><li>Have run one headless prompt</li></ul>
+</section>
+<section class="chapter" id="chapter-10">
+  <p class="eyebrow">Part IV · Other surfaces</p>
+  <h2><span>Chapter 10</span> Cloud agents</h2>
+  <p class="focus">Give the agent a computer, then review the pull request.</p>
+  <h3>Goals</h3>
+  <ul><li>Explain why a cloud agent needs an environment, not just a repo URL.</li><li>Start a cloud agent and find the branch it pushed.</li><li>Put secrets in the dashboard, not in the prompt.</li></ul>
+  <h3>A machine of its own</h3><p>A cloud agent runs in an isolated VM with the repos, dependencies, secrets, and network access you configured. It can build, test, and use a desktop and browser. It works on a separate branch and pushes it for review. You can run many at once, and your laptop can sleep. Teammates can steer the same agent from Slack, Microsoft Teams, Jira, Linear, or GitHub. Agents started from those shared surfaces run under a team service account so personal secrets stay off the machine. Each follow-up still uses the sender&#x27;s own MCP connections, approvals, and billing.</p><h3>Set up the environment first</h3><p>An admin connects source control: GitHub (cloud or Enterprise Server), GitLab (cloud or self-hosted), Bitbucket Cloud, or Azure DevOps. You need write access to the repo. Create an environment from the Cloud Agents dashboard. The recommended path is agent-led setup: connect the repos, add secrets the install needs, review the install scripts, save, and confirm the Build succeeded. You can also use a snapshot or a Dockerfile described in .cursor/environment.json. New agents start from that Build. If tests need a command, put it in AGENTS.md or a skill. Multi-repo environments fit work that spans a frontend and a backend.</p><h3>Secrets, artifacts, and access</h3><p>Add secrets in the Cloud Agents dashboard. They are injected when an agent starts. An agent that is already running will not see a secret you add later; start a new one. Prefer that dashboard over baking .env files into a snapshot. The agent can attach screenshots, videos, and logs to the pull request. You can also take the remote desktop, try the change yourself, and hand control back. Cloud agents are on eligible paid plans. On current plans that means Premium and above, Teams, and Enterprise. Free and Plus do not include them. Legacy Start, Pro, Pro+, and Ultra plans include them too. You will be asked for a spend limit the first time.</p>
+  <h3>Prompts to paste</h3><pre>Add an empty state to the invoice list when there are no invoices. Match the existing empty-state component. Run the test suite. Open a pull request and write what you tested.</pre>
+  <h3>Practice</h3>
+  <ol><li>Open the Cloud Agents dashboard and see whether an environment and a successful Build exist.</li><li>If they do, start one small task and read the pull request without merging it.</li><li>Name one secret the app needs and confirm it is in the dashboard, not in the chat.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checks"><li>Source control is connected</li><li>A Build has succeeded for the environment</li><li>You can find a cloud agent&#x27;s branch and artifacts</li></ul>
+</section>
+<section class="chapter" id="chapter-11">
+  <p class="eyebrow">Part IV · Other surfaces</p>
+  <h2><span>Chapter 11</span> Start work from where you already are</h2>
+  <p class="focus">Kick off a cloud agent without opening the editor.</p>
+  <h3>Goals</h3>
+  <ul><li>Start an agent from the desktop Cloud option, the web, or a comment.</li><li>Write a kickoff that includes scope and a test.</li><li>Know who can see the run and send a follow-up.</li></ul>
+  <h3>Where a run can start</h3><p>In the desktop app, choose Cloud in the dropdown under the agent input. On the web, start it from the agents app. On iPhone or iPad, use the Grok Build iOS app. In Slack or Linear, mention @Build. On a GitHub pull request or issue, comment @cursor. On a Bitbucket pull request, comment @build. There is also an API. The GitHub and Slack apps have to be installed by someone who can administer those workspaces. A cloud agent used to be called a Background Agent; the job is the same.</p><h3>Write the kickoff like a ticket</h3><p>The comment is the whole assignment. Include the outcome, the files or screen if you know them, what not to change, and how to test. Ask for a pull request. If the environment cannot run the tests, the agent will still edit code and you will be the first person to find out it fails. Fix the environment or the AGENTS.md note, then run again. Do not paste passwords, tokens, or customer data into the kickoff.</p><h3>Steer together</h3><p>People on the same Grok Build team can open a shared agent and see the conversation, the diff, and the artifacts. They also need their own source-control account connected, plus access to that repository. Team membership alone is not repo access. Follow-up messages are limited by the team&#x27;s follow-up settings. When a run never starts, check that you are signed in, the provider is connected, you can write to the repo, and the plan includes cloud agents.</p>
+  <h3>Prompts to paste</h3><pre>@cursor Fix the empty invoice list so it shows the shared empty state instead of a blank page. Run the test suite. Open a PR and note what you tested.</pre>
+  <h3>Practice</h3>
+  <ol><li>Draft a kickoff comment for a real bug and delete any secret before you send it.</li><li>Start it from one surface you do not usually use.</li><li>Send one follow-up that narrows the task instead of restarting from zero.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checks"><li>Know the mention for Slack, GitHub, and Bitbucket</li><li>Kickoffs include a test</li><li>You can open a teammate&#x27;s run only when you also have repo access</li></ul>
+</section>
+<section class="chapter" id="chapter-12">
+  <p class="eyebrow">Part V · Practice</p>
+  <h2><span>Chapter 12</span> Four workflows you can repeat</h2>
+  <p class="focus">Explain, fix, build, and review until the loop is boring.</p>
+  <h3>Goals</h3>
+  <ul><li>Run each workflow once on a real repository.</li><li>Choose Plan or Debug on purpose.</li><li>Keep a short weekly practice plan.</li></ul>
+  <h3>Explain</h3><p>Use Ask, or a normal chat where you forbid edits. Ask for entry points, how data moves, and what to read first. Stop when you can draw the path from a user action to the code that handles it. This is the right first workflow in any repo you do not know.</p><h3>Fix</h3><p>Paste the error, the steps, and the expected behavior. Use Agent when the cause is likely visible in the code. Use Debug when you have already guessed twice and been wrong, or when timing is part of the bug. Reproduce the steps the agent gives you so the logs are real. After the fix, run the same steps again and ask it to remove the instrumentation.</p><h3>Build, then review</h3><p>For a feature with a real design choice, start in Plan. Edit the plan until the files and the check are specific, then approve. For a change that is already specified, stay in Agent. When the diff is ready, switch to a review pass: bugs, missing tests, and risk. You can ask for that review in a fresh Ask chat so it does not keep editing. For a feature or a migration that is too big for one thread, create a Project. A coordinator agent plans the work and delegates pieces to other agents. You still review every pull request.</p>
+  <h3>Prompts to paste</h3><pre>Explain this codebase. Name the entry points and the path from a user action to the code that handles it. Do not edit files.</pre><pre>Review the current diff for bugs, missing tests, and merge risk. Do not edit files.</pre>
+  <h3>Practice</h3>
+  <ol><li>This week, run Explain on one unfamiliar folder.</li><li>Run Fix on one bug you can reproduce.</li><li>Run Build on one change you are willing to throw away, then run Review on the diff.</li></ol>
+  <h3>Exit checklist</h3>
+  <ul class="checks"><li>Have finished all four workflows once</li><li>Have used Plan or Debug on purpose</li><li>Have a weekly slot to repeat one workflow</li></ul>
+</section>
+    <section class="chapter" id="appendix">
+      <p class="eyebrow">Appendix</p>
+      <h2>Shortcuts, prompts, and recovery</h2>
+      <h3>Shortcut card</h3>
+      <ul><li>Desktop: Cmd+I / Ctrl+I opens the agent.</li><li>Desktop: Shift+Tab cycles modes. The mode picker does the same.</li><li>Desktop: Cmd+L or Cmd+K (Ctrl+L or Ctrl+K) sends the selection to the agent.</li><li>Desktop: type @ to attach a file, folder, or rule.</li><li>Desktop: Stop ends the current turn. Restore Checkpoint rolls files back.</li><li>Terminal: grok starts a session. grok update updates it. Ctrl+Q quits.</li><li>Terminal: Shift+Tab cycles modes. Ctrl+. lists shortcuts. Ctrl+R resumes.</li><li>Terminal plan review: a approves, s requests changes, c comments, q quits.</li><li>Terminal: /plan enters Plan mode. /view-plan reopens a plan. /usage shows credits.</li><li>Headless: grok -p &quot;your task&quot;. Sign in over SSH with grok login --device-auth.</li><li>Cloud from chat: choose Cloud under the agent input.</li><li>Slack or Linear: @Build. GitHub: @cursor. Bitbucket: @build.</li></ul>
+      <h3>Prompt card</h3>
+      <h3>Map a repo</h3><pre>Explain this codebase. Point me to the main entry points, key modules, and anything I should read before making changes.</pre><h3>Offer options</h3><pre>Suggest three small, safe improvements. Explain the tradeoff of each and wait for me to choose one.</pre><h3>Fix a bug</h3><pre>When I do &lt;steps&gt;, I get &lt;actual&gt;. Expected: &lt;behavior&gt;. Here is the error: &lt;paste&gt;. Find the cause, fix it, and run &lt;test command&gt;.</pre><h3>Plan a feature</h3><pre>Add &lt;outcome&gt; in &lt;place&gt;. Constraints: &lt;what must not change&gt;. Plan the approach and wait for approval before editing.</pre><h3>Review only</h3><pre>Review the current diff for bugs, missing tests, and merge risk. Do not edit files.</pre><h3>Cloud handoff</h3><pre>Do &lt;outcome&gt;. Match &lt;existing pattern&gt;. Run &lt;tests&gt;. Open a pull request and write what you tested.</pre>
+      <h3>When it goes wrong</h3>
+      <ul><li>It edited the wrong area. Press Stop. Restore the checkpoint. Restate the task with an @ path and a smaller scope.</li><li>The plan is plausible but wrong. Do not approve it. Comment on the step that is off, or quit and rewrite the outcome.</li><li>The same mistake keeps coming back. Add a short rule or an AGENTS.md note. Do not keep repeating it in chat.</li><li>Tests were never run. Ask for the exact command from the README, and read the output before you commit.</li><li>A cloud run cannot see a new secret. Secrets load at start. Start a new agent after you add one.</li><li>A cloud run never starts. Check sign-in, the source-control connection, write access, and that the plan includes cloud agents.</li><li>You are unsure the UI works. Ask for a browser check, or take the cloud desktop and click the flow yourself.</li><li>The chat is tangled. Fork from the last good message, or start a new chat with a cleaner task.</li></ul>
+    </section>
+  </div>
+</main>
+<footer>
+  <p>End of the textbook manual. Official docs: <a href="https://docs.grok.com/build">https://docs.grok.com/build</a></p>
+</footer>
+</body>
+</html>
