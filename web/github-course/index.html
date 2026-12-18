@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>GitHub Mastery: A Four-Month Textbook Course</title>
+<style>
+  :root {
+    --ink:#1a1f2e; --muted:#57606a; --accent:#0969da; --gold:#9a3412;
+    --lab:#0e7c66; --bg:#f4f1eb; --card:#fffdf8; --rule:#e0d8cc;
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body {
+    margin:0; color:var(--ink);
+    font-family:"Iowan Old Style", Palatino, Georgia, serif; line-height:1.55;
+    background:
+      radial-gradient(900px 420px at 0% -10%, #dde8f7 0%, transparent 55%),
+      radial-gradient(800px 480px at 100% 0%, #f0e4d4 0%, transparent 50%),
+      var(--bg);
+  }
+  .hero {
+    background:linear-gradient(165deg,#0d1117 0%,#161b22 55%,#0e3d60 100%);
+    color:#f0f3f6; padding:4rem 1.25rem 3rem;
+  }
+  .wrap { max-width:760px; margin:0 auto; }
+  .brand {
+    font-family:ui-sans-serif,system-ui,sans-serif; letter-spacing:.14em;
+    text-transform:uppercase; color:#79c0ff; font-size:.78rem;
+  }
+  h1 { font-size:clamp(2rem,5.5vw,3.1rem); line-height:1.08; margin:.6rem 0 .8rem; }
+  .hero p { color:#c9d1d9; max-width:40rem; }
+  .cta { display:flex; flex-wrap:wrap; gap:.7rem; margin-top:1.2rem; }
+  .btn {
+    font-family:ui-sans-serif,system-ui,sans-serif; text-decoration:none;
+    border-radius:8px; padding:.7rem 1rem; font-weight:650; font-size:.95rem;
+  }
+  .btn-primary { background:#0969da; color:#fff; }
+  .btn-ghost { color:#f0f3f6; border:1px solid #30363d; }
+  main { padding:2rem 1.25rem 4rem; }
+  .card, .week {
+    background:var(--card); border:1px solid var(--rule); border-radius:14px;
+    padding:1.2rem 1.25rem .7rem; margin:0 0 1rem;
+  }
+  .toc a {
+    display:flex; gap:.7rem; text-decoration:none; color:var(--ink);
+    font-family:ui-sans-serif,system-ui,sans-serif; font-size:.94rem; padding:.32rem 0;
+  }
+  .toc a span { color:var(--gold); min-width:1.6rem; font-variant-numeric:tabular-nums; }
+  .toc-part {
+    font-family:ui-sans-serif,system-ui,sans-serif; color:var(--gold);
+    font-size:.76rem; letter-spacing:.07em; text-transform:uppercase; margin:1rem 0 .15rem;
+  }
+  .eyebrow {
+    font-family:ui-sans-serif,system-ui,sans-serif; color:var(--gold);
+    font-size:.78rem; letter-spacing:.05em; text-transform:uppercase; margin:0;
+  }
+  h2 { font-size:1.55rem; line-height:1.2; margin:.15rem 0 .4rem; }
+  h2 span { display:block; font-size:.85rem; color:var(--muted); }
+  h3 { font-family:ui-sans-serif,system-ui,sans-serif; font-size:1rem; margin:1rem 0 .35rem; }
+  h4 { font-family:ui-sans-serif,system-ui,sans-serif; font-size:.92rem; margin:.8rem 0 .25rem; color:var(--lab); }
+  .focus { color:var(--muted); }
+  .lab {
+    border:1px solid #b7e0d4; background:#f3fbf8; border-radius:10px;
+    padding:.4rem 1rem .7rem; margin:1rem 0;
+  }
+  .checks li { list-style:square; }
+  footer { max-width:760px; margin:0 auto; padding:0 1.25rem 3rem; color:var(--muted); }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <p class="brand">Four-month textbook course</p>
+  <h1>GitHub Mastery: A Four-Month Textbook Course</h1>
+  <p>Basics first. Then GitHub with Grok Build. Reading plus labs every week.</p>
+  <div class="cta">
+    <a class="btn btn-primary" href="#contents">Start reading</a>
+    <a class="btn btn-ghost" href="pdf/GitHub_Four_Month_Course.pdf">Download the PDF</a>
+  </div>
+</div></header>
+<main><div class="wrap">
+  <section class="card">
+    <h2>How to use this course</h2>
+    <p>Each week has reading and a required lab. Without the labs you will not learn enough to use GitHub with Grok Build safely. Plan 2–4 hours a week on a practice repository you own.</p>
+    <h3>The four months</h3>
+    <ol><li><strong>Month 1 · GitHub foundations</strong> (Weeks 1–4) — Accounts, repositories, everyday Git, and branches until you can push with confidence.</li><li><strong>Month 2 · Collaboration on GitHub</strong> (Weeks 5–8) — Issues, pull requests, review, and team habits so other people can work with you.</li><li><strong>Month 3 · GitHub with Grok Build</strong> (Weeks 9–12) — Connect Grok Build to your repos, steer agents, review their pull requests, and teach the project with rules.</li><li><strong>Month 4 · Real workflows and a capstone</strong> (Weeks 13–16) — Cloud agents from GitHub, CI that agents can run, multi-file features, and one finished contribution.</li></ol>
+  </section>
+  <nav class="card toc" id="contents"><h2>Contents</h2><p class='toc-part'>Month 1 · GitHub foundations</p><a href='#week-1'><span>01</span> Your GitHub account and workspace</a><a href='#week-2'><span>02</span> Repositories: create, read, and document</a><a href='#week-3'><span>03</span> Everyday Git: status, add, commit, push, pull</a><a href='#week-4'><span>04</span> Branches: safe places to try work</a><p class='toc-part'>Month 2 · Collaboration on GitHub</p><a href='#week-5'><span>05</span> Issues: the work tracker</a><a href='#week-6'><span>06</span> Pull requests: propose, discuss, merge</a><a href='#week-7'><span>07</span> Code review that helps</a><a href='#week-8'><span>08</span> Notifications, organizations, and project hygiene</a><p class='toc-part'>Month 3 · GitHub with Grok Build</p><a href='#week-9'><span>09</span> Meet Grok Build as a GitHub teammate</a><a href='#week-10'><span>10</span> Local agent loop: edit, diff, push</a><a href='#week-11'><span>11</span> Reviewing agent pull requests</a><a href='#week-12'><span>12</span> Teach the repo: AGENTS.md, rules, and skills</a><p class='toc-part'>Month 4 · Real workflows and a capstone</p><a href='#week-13'><span>13</span> Cloud agents and GitHub kickoff</a><a href='#week-14'><span>14</span> Checks, Actions, and agent-friendly CI</a><a href='#week-15'><span>15</span> Plan Mode for multi-file GitHub work</a><a href='#week-16'><span>16</span> Capstone: ship a real contribution</a><a href='#appendix'><span>A</span> Appendix</a></nav>
+  
+<section class="week" id="week-1">
+  <p class="eyebrow">Month 1 · GitHub foundations</p>
+  <h2><span>Week 1</span> Your GitHub account and workspace</h2>
+  <p class="focus">Sign up, secure the account, and learn the website layout before you touch Git.</p>
+  <h3>Learning goals</h3><ul><li>Create or secure a GitHub account with two-factor authentication.</li><li>Install Git on your computer and confirm github.com opens in a browser.</li><li>Name the main areas of the GitHub website: Home, Notifications, Your repositories, Settings.</li></ul>
+  <h3>Reading</h3><h3>What GitHub is</h3><p>GitHub is a website and a set of tools for storing software projects and working on them with other people. Under the hood, projects use Git: a history of every saved change. GitHub adds a home page for each project, discussion tools, review tools, and automation. You do not need to be a professional programmer to start. You do need an account, a browser, and a willingness to practice small steps every week.</p><h3>Account security</h3><p>Treat your GitHub account like email for your work identity. Use a unique password or a password manager. Turn on two-factor authentication (2FA) with an authenticator app or a passkey. Avoid SMS if you can. Add a recovery method so you are not locked out. Never share personal access tokens in chat, screenshots, or public repositories. If a token leaks, revoke it in Settings immediately.</p><h3>The website map</h3><p>After you sign in, the top bar usually shows search, create (+), notifications (bell), and your avatar. Your avatar opens Settings, Your repositories, and Your organizations. The Home feed shows activity for repos you watch or contribute to. Notifications is your inbox for mentions, reviews, and failed checks. Spend this week clicking around a public repo you care about without changing anything. Orientation beats speed.</p><h3>Git versus GitHub</h3><p>Git runs on your computer (and inside GitHub). It records commits: snapshots with a message. GitHub hosts remote copies of those histories and adds Issues, Pull Requests, Actions, and more. You can use GitHub in the browser for many tasks. Larger edits usually need Git on a laptop plus an editor. This course uses both.</p>
+  <div class="lab">
+    <h3>Lab 1 · Secure account and map the site</h3>
+    <p class="focus">Estimated time: 45–60 minutes</p>
+    <h4>Prep</h4><ul><li>A computer with a browser.</li><li>Email address you control.</li><li>Optional: phone authenticator app (Google Authenticator, 1Password, Authy, or similar).</li></ul>
+    <h4>Steps</h4><ol><li>Go to github.com. Sign in or create an account.</li><li>Open Settings → Password and authentication. Enable 2FA. Confirm you can still sign in.</li><li>Open Settings → Emails. Confirm your primary email. Decide whether it is public on your profile.</li><li>Open your profile. Set a clear display name and a short bio (one sentence is enough).</li><li>From the top search box, find a public repository you know (for example facebook/react or microsoft/vscode). Open it.</li><li>Without editing, click these tabs if present: Code, Issues, Pull requests, Actions, Security. Write one sentence per tab about what you see.</li><li>Open the Notifications page from the bell icon. Note whether the inbox is empty or full.</li><li>Install Git if needed. On macOS: xcode-select --install or install from git-scm.com. On Windows: Git for Windows. On Linux: your package manager (apt install git).</li><li>In a terminal, run: git --version. Write down the version number.</li></ol>
+    <h4>Done when</h4><ul><li>2FA is on and you can still sign in.</li><li>You have notes describing five GitHub tabs on a public repo.</li><li>git --version prints a version on your machine.</li></ul>
+  </div>
+  <h3>Exit checklist</h3><ul class="checks"><li>Account created or recovered</li><li>2FA enabled</li><li>Profile readable</li><li>Git installed and version recorded</li></ul>
+</section>
+<section class="week" id="week-2">
+  <p class="eyebrow">Month 1 · GitHub foundations</p>
+  <h2><span>Week 2</span> Repositories: create, read, and document</h2>
+  <p class="focus">A repository is the home for a project. Learn to create one and write a README strangers can follow.</p>
+  <h3>Learning goals</h3><ul><li>Create a public practice repository on GitHub.</li><li>Explain README, LICENSE, .gitignore, and the default branch.</li><li>Clone the repository to your computer and open it in a folder.</li></ul>
+  <h3>Reading</h3><h3>What a repository holds</h3><p>A repository (repo) is a project folder with history. On GitHub it also has a web page. The Code tab shows files. The default branch (usually main) is the accepted current version. Releases mark versions you ship. Topics and a description help people find the repo. Visibility can be public (anyone can read) or private (only people you invite). For this course, use a public practice repo unless your workplace forbids it.</p><h3>README is the front door</h3><p>README.md is Markdown: plain text with light formatting. A good README answers: What is this? How do I run it? How do I contribute? What license applies? Write for a tired stranger. Short paragraphs beat long walls. Link to docs when they exist. If the project is a learning sandbox, say so in the first paragraph.</p><h3>LICENSE and .gitignore</h3><p>A LICENSE file tells others what they may do with your code. MIT and Apache-2.0 are common for learning projects. If you skip a license, default copyright rules apply and reuse is unclear. A .gitignore file lists files Git should not track (secrets, build folders, OS junk). Never commit .env files with passwords. Add them to .gitignore early.</p><h3>Clone means copy with history</h3><p>Cloning downloads the repo and its Git history to your machine. After cloning, you work in that folder, commit locally, then push to GitHub. HTTPS cloning is simplest for beginners. SSH cloning needs a key pair uploaded to GitHub. Either works; pick one and stick with it for Month 1.</p>
+  <div class="lab">
+    <h3>Lab 2 · Create and clone a practice repo</h3>
+    <p class="focus">Estimated time: 60–75 minutes</p>
+    <h4>Prep</h4><ul><li>GitHub account from Week 1.</li><li>Terminal and Git working.</li><li>A text editor (VS Code, Grok Build desktop, Notepad++, or similar).</li></ul>
+    <h4>Steps</h4><ol><li>On github.com click + → New repository.</li><li>Name it github-course-practice (or similar). Make it Public. Check Add a README file. Add a .gitignore for your language if offered (Python or Node is fine). Choose MIT License. Create repository.</li><li>Edit the README on the website. Add: a one-line purpose, a How to use section with three bullet steps, and a Course note that this repo is for lab practice. Commit the change on main.</li><li>Copy the clone URL from the green Code button.</li><li>In a terminal, go to a learning folder. Run: git clone &lt;URL&gt;. Then: cd github-course-practice.</li><li>Run: ls (or dir on Windows) and git status. Confirm the README is present and the working tree is clean.</li><li>Open README.md in your editor. Add a Lab log section with today&#x27;s date and one sentence. Save.</li><li>Run: git add README.md &amp;&amp; git status. Confirm only README is staged.</li><li>Run: git commit -m &quot;Add lab log to README&quot;. Then: git push. Refresh the GitHub page and confirm the change appears.</li></ol>
+    <h4>Done when</h4><ul><li>The repo exists on GitHub with README, license, and .gitignore.</li><li>A local clone exists and you pushed one commit from your computer.</li><li>You can explain clone vs download ZIP in one sentence.</li></ul>
+  </div>
+  <h3>Exit checklist</h3><ul class="checks"><li>Practice repo created</li><li>README rewritten once</li><li>Clone + push succeeded</li></ul>
+</section>
+<section class="week" id="week-3">
+  <p class="eyebrow">Month 1 · GitHub foundations</p>
+  <h2><span>Week 3</span> Everyday Git: status, add, commit, push, pull</h2>
+  <p class="focus">Build muscle memory for the five commands you will use constantly.</p>
+  <h3>Learning goals</h3><ul><li>Use git status to know what changed before you commit.</li><li>Write commit messages that say why, not only what.</li><li>Pull before you push when working across two places.</li></ul>
+  <h3>Reading</h3><h3>The working loop</h3><p>Edit files → git status → git add → git commit → git push. That loop is most of beginner Git. git status is your map: modified, staged, untracked. Read it every time. git add chooses what enters the next snapshot. git commit saves the snapshot with a message. git push sends commits to GitHub. git pull brings new commits from GitHub into your local branch.</p><h3>Commit messages</h3><p>A useful message completes the sentence: If applied, this commit will… Examples: Fix typo in install steps; Add lab notes for week 3. Avoid messages like update or fix that say nothing. Prefer one logical change per commit while learning. You can refine style later; clarity beats cleverness.</p><h3>Mistakes beginners make</h3><p>Committing secrets. Fix by rotating the secret and removing it from history if needed—ask for help before rewriting history on shared branches. Committing huge binary folders. Use .gitignore. Forgetting to pull after editing on the website, then getting a rejected push. Pull (or pull --rebase if that is your team style), resolve conflicts carefully, then push. Never force-push to main while learning.</p><h3>Seeing history</h3><p>git log --oneline shows recent commits. On GitHub, the Commits page shows the same history with avatars and links. Reading history teaches you how a project evolved. When something breaks, history helps you find when it broke. Practice reading before you need it in a crisis.</p>
+  <div class="lab">
+    <h3>Lab 3 · Ten commits of deliberate practice</h3>
+    <p class="focus">Estimated time: 60 minutes</p>
+    <h4>Prep</h4><ul><li>Local clone of github-course-practice from Week 2.</li><li>Editor open in that folder.</li></ul>
+    <h4>Steps</h4><ol><li>Create a folder notes/ and a file notes/week03.md with a heading and three bullet goals for this week.</li><li>Run git status. Stage and commit with message: Add week 3 notes skeleton. Push.</li><li>Add five short glossary terms to notes/week03.md (repository, commit, branch, remote, pull request). Commit and push.</li><li>On github.com, edit notes/week03.md in the browser. Add one line: Edited on the website. Commit.</li><li>On your computer, change the same file differently without pulling. Try git push. Read the error.</li><li>Run git pull. If Git opens a merge commit or rebases, follow the prompts. Open the file, keep both useful lines, save.</li><li>If a merge happened: git add notes/week03.md &amp;&amp; git commit (if needed) &amp;&amp; git push.</li><li>Run git log --oneline -n 10. Paste the output into notes/week03.md under a History sample heading. Commit and push.</li><li>Write three sentences in the notes file: what status showed, what the rejected push meant, what pull did.</li></ol>
+    <h4>Done when</h4><ul><li>You have at least five local commits pushed for this lab.</li><li>You recovered from a rejected push by pulling.</li><li>Your notes explain status, push rejection, and pull in your own words.</li></ul>
+  </div>
+  <h3>Exit checklist</h3><ul class="checks"><li>Can run status/add/commit/push without notes</li><li>Survived a pull after a website edit</li><li>Commit messages describe why</li></ul>
+</section>
+<section class="week" id="week-4">
+  <p class="eyebrow">Month 1 · GitHub foundations</p>
+  <h2><span>Week 4</span> Branches: safe places to try work</h2>
+  <p class="focus">Keep main stable. Do experiments on a branch, then merge with a pull request next month.</p>
+  <h3>Learning goals</h3><ul><li>Create, switch, and delete branches locally and on GitHub.</li><li>Explain why main should stay releasable.</li><li>Open a comparison view between a branch and main.</li></ul>
+  <h3>Reading</h3><h3>Why branches exist</h3><p>A branch is a movable label pointing at a commit. Creating a branch lets you build a change without disturbing main. Teams protect main so random experiments do not break the default project. Your practice repo may not need protection rules yet, but the habit still matters: new work gets a new branch.</p><h3>Naming branches</h3><p>Use short, readable names: week04-glossary, fix-readme-typo, feature/notes-index. Include a ticket number when your team uses them (issue-12-login-copy). Avoid spaces. Avoid branch names that look like passwords.</p><h3>Commands to know</h3><p>git switch -c name creates and switches (older Git uses checkout -b). git switch main returns to main. git branch lists local branches. git push -u origin name publishes the branch. On GitHub, branches appear in the branch dropdown on the Code tab. Deleting a merged branch reduces clutter; deleting an unmerged branch throws away that line of work—be sure first.</p><h3>Merge preview</h3><p>Next month you will open pull requests. This week, use Compare on GitHub to see a diff from your branch to main. Reading diffs is a career skill. Start with small diffs so the screen is not overwhelming.</p>
+  <div class="lab">
+    <h3>Lab 4 · Feature branch and compare view</h3>
+    <p class="focus">Estimated time: 50–70 minutes</p>
+    <h4>Prep</h4><ul><li>Clean main branch: git switch main &amp;&amp; git pull.</li></ul>
+    <h4>Steps</h4><ol><li>Create a branch: git switch -c week04-branching-lab.</li><li>Add notes/week04.md describing branches in your own words (half a page).</li><li>Commit and push with upstream: git push -u origin week04-branching-lab.</li><li>On GitHub, switch the branch dropdown to week04-branching-lab. Confirm the file exists there and not only locally.</li><li>Open the Compare link (or /compare/main...week04-branching-lab). Read the diff. Screenshot or note how many files changed.</li><li>Switch back to main locally: git switch main. Confirm notes/week04.md is absent on main (until merged later).</li><li>Make a tiny commit on main (update Lab log date). Push main.</li><li>Switch back to your lab branch. Run git merge main (or rebase if you already use it). Resolve if needed. Push the branch again.</li><li>In notes/week04.md on the branch, add: why keeping week04 work off main felt safer. Commit and push.</li></ol>
+    <h4>Done when</h4><ul><li>A named branch exists on GitHub with your week04 notes.</li><li>You viewed a compare diff against main.</li><li>You can switch between main and the branch locally without fear.</li></ul>
+  </div>
+  <h3>Exit checklist</h3><ul class="checks"><li>Created and pushed a branch</li><li>Compared branch to main on GitHub</li><li>Merged or rebased main into the branch once</li></ul>
+</section>
+<section class="week" id="week-5">
+  <p class="eyebrow">Month 2 · Collaboration on GitHub</p>
+  <h2><span>Week 5</span> Issues: the work tracker</h2>
+  <p class="focus">Capture bugs and tasks so work does not live only in your head.</p>
+  <h3>Learning goals</h3><ul><li>Write a clear bug issue and a clear task issue.</li><li>Use labels, assignees, and milestones when available.</li><li>Link commits or branches to issues with keywords.</li></ul>
+  <h3>Reading</h3><h3>Issues are durable notes</h3><p>An Issue records something to discuss or do: a bug, a feature idea, a chore. Good issues outlive chat threads. They have a number (#12) you can reference from commits and pull requests. Closing an issue marks the work done. Reopening is allowed when the fix failed.</p><h3>Bug report structure</h3><p>Title: short failure statement. Body: what you expected, what happened, steps to reproduce, environment (OS, browser, versions), and screenshots if useful. Separate facts from guesses. One bug per issue when possible. For tasks, write the outcome that means done.</p><h3>Labels and triage</h3><p>Labels like bug, docs, good first issue help sorting. Assignees show who owns the next action. Milestones group work toward a date or release. On small personal repos, even two labels (bug, chore) help. Avoid twenty unused labels.</p><h3>Linking work</h3><p>In a commit or pull request body, phrases like Fixes #12 or Closes #12 can close the issue when the PR merges (on the default branch). Use Refs #12 when you only want a mention. Linking keeps history searchable.</p>
+  <div class="lab">
+    <h3>Lab 5 · Issue tracker for the practice repo</h3>
+    <p class="focus">Estimated time: 55 minutes</p>
+    <h4>Prep</h4><ul><li>Practice repo on GitHub.</li><li>Issues enabled (default for new repos).</li></ul>
+    <h4>Steps</h4><ol><li>Create issue #1 titled: Docs: README missing setup time estimate. Body: expected section, actual gap, done when README lists time.</li><li>Create issue #2 titled: Bug: Lab log has no newest-first order. Body: steps, expected, actual (even if minor).</li><li>Add labels: create docs and bug if missing, apply them.</li><li>Assign issue #1 to yourself.</li><li>On a branch week05-issues, edit README to fix issue #1. Commit with message: Clarify setup time in README. Fixes #&lt;number&gt;.</li><li>Push the branch. Do not merge yet if you prefer waiting for Week 6 PR lab—or open a small PR and merge if you already know how.</li><li>Comment on issue #2 with a proposed approach in three bullets. Do not close it yet.</li><li>Star your own practice repo. Enable Watch → Participating or All for this repo only.</li><li>Export or copy both issue URLs into notes/week05.md and push that note on a branch or main.</li></ol>
+    <h4>Done when</h4><ul><li>Two quality issues exist with labels.</li><li>At least one commit references an issue number.</li><li>You can open Issues and find both in under ten seconds.</li></ul>
+  </div>
+  <h3>Exit checklist</h3><ul class="checks"><li>Wrote a bug issue and a task issue</li><li>Used labels and assignee</li><li>Referenced an issue from a commit</li></ul>
+</section>
+<section class="week" id="week-6">
+  <p class="eyebrow">Month 2 · Collaboration on GitHub</p>
+  <h2><span>Week 6</span> Pull requests: propose, discuss, merge</h2>
+  <p class="focus">A pull request (PR) is how you ask to merge a branch after review.</p>
+  <h3>Learning goals</h3><ul><li>Open a PR with a clear summary and test plan.</li><li>Respond to review comments without taking them personally.</li><li>Merge with a strategy your repo allows (merge commit, squash, or rebase).</li></ul>
+  <h3>Reading</h3><h3>Anatomy of a PR</h3><p>A pull request compares a head branch to a base branch (often main). The Conversation tab holds discussion. Files changed shows the diff. Checks show automated tests if configured. Reviewers approve, comment, or request changes. Merging applies the work to the base branch. Closing without merge abandons or defers it.</p><h3>Writing the description</h3><p>Template: Why (problem), What (change), How tested, Risks, Screenshots. Link Issues with Fixes #n. Assume reviewers did not watch you work. Short paragraphs. Bullet the test plan so others can repeat it.</p><h3>Merge strategies</h3><p>Create a merge commit keeps all commits. Squash and merge folds them into one commit on main (tidy history). Rebase and merge replays commits without a merge commit. Pick what the repo recommends. On your practice repo, squash is often easiest while learning.</p><h3>PR etiquette</h3><p>Keep PRs small when you can. Respond to every review thread. Mark conversations resolved when fixed. Do not merge if you do not understand a change—even your own after a long break. Prefer draft PRs for early feedback before the work is ready.</p>
+  <div class="lab">
+    <h3>Lab 6 · Open, review, and merge a PR</h3>
+    <p class="focus">Estimated time: 70 minutes</p>
+    <h4>Prep</h4><ul><li>Branch with unfinished work from Week 4 or 5, or create week06-pr-lab from main.</li></ul>
+    <h4>Steps</h4><ol><li>Ensure your branch has at least two commits of meaningful notes or docs changes.</li><li>Push the branch. On GitHub click Compare &amp; pull request.</li><li>Write a full description using Why / What / How tested / Risks. Link an issue if one fits.</li><li>Self-review the Files changed tab. Fix anything embarrassing with a follow-up commit and push.</li><li>If possible, ask a friend to comment—or leave a review on your own PR noting one improvement, then address it in a new commit.</li><li>Merge the PR (squash preferred). Confirm the issue closes if you used Fixes #n.</li><li>Locally: git switch main &amp;&amp; git pull. Confirm the files arrived.</li><li>Delete the remote branch when GitHub offers it. Delete the local branch: git branch -d week06-pr-lab.</li><li>Write notes/week06.md: what the PR URL was, which merge button you used, and one thing you would do differently.</li></ol>
+    <h4>Done when</h4><ul><li>A merged PR exists on the practice repo.</li><li>Main locally matches GitHub after pull.</li><li>The feature branch is cleaned up remotely.</li></ul>
+  </div>
+  <h3>Exit checklist</h3><ul class="checks"><li>Opened a PR with a real description</li><li>Merged to main</li><li>Pulled main locally afterward</li></ul>
+</section>
+<section class="week" id="week-7">
+  <p class="eyebrow">Month 2 · Collaboration on GitHub</p>
+  <h2><span>Week 7</span> Code review that helps</h2>
+  <p class="focus">Give and receive feedback that improves the change without demoralizing people.</p>
+  <h3>Learning goals</h3><ul><li>Leave inline comments on a diff.</li><li>Separate blocking issues from optional nits.</li><li>Change a PR based on feedback and re-request review.</li></ul>
+  <h3>Reading</h3><h3>What review is for</h3><p>Review catches bugs, unclear naming, missing tests, and accidental secrets. It also spreads knowledge. It is not a dominance contest. Aim for: Could a teammate maintain this? Would I approve shipping this risk?</p><h3>How to comment</h3><p>Point at a line. State the problem, then a suggested direction. Prefer examples. Prefix optional polish with nit:. Ask questions when unsure. Praise clear work briefly—it teaches what good looks like.</p><h3>Receiving review</h3><p>Assume good intent. If feedback is unclear, ask. If you disagree, explain with evidence. Push fixes as new commits (easier to re-review) unless the team asks you to amend. Re-request review when ready.</p><h3>Reviewing your own PR first</h3><p>Always read your Files changed tab before inviting humans. You will catch half the issues. This habit matters even more when an AI agent drafts the PR later in the course.</p>
+  <div class="lab">
+    <h3>Lab 7 · Review drill on a docs PR</h3>
+    <p class="focus">Estimated time: 60 minutes</p>
+    <h4>Prep</h4><ul><li>Create a branch with intentional small flaws in a Markdown file (typo, unclear sentence, missing step).</li></ul>
+    <h4>Steps</h4><ol><li>Open a draft PR titled Review drill: notes improvements.</li><li>In Files changed, start a review. Leave at least three inline comments: one blocking, one question, one nit.</li><li>Submit the review as Comment (or Request changes if you are simulating a teammate).</li><li>Address the blocking item in a new commit. Reply to each thread with Done or a short answer.</li><li>Resolve conversations that are finished.</li><li>Mark the PR ready and merge after a final self-approve decision written in the Conversation tab.</li><li>Find a public PR on an open-source repo. Read the description and one file. Write a private note: would you approve? why?</li><li>Add notes/week07.md with a personal definition of blocking vs nit. Commit via PR or direct to main.</li></ol>
+    <h4>Done when</h4><ul><li>You submitted a multi-comment review on a PR.</li><li>You fixed feedback with a follow-up commit.</li><li>You wrote your blocking vs nit rule.</li></ul>
+  </div>
+  <h3>Exit checklist</h3><ul class="checks"><li>Inline review comments practiced</li><li>Follow-up commit addressed feedback</li><li>Personal review bar written down</li></ul>
+</section>
+<section class="week" id="week-8">
+  <p class="eyebrow">Month 2 · Collaboration on GitHub</p>
+  <h2><span>Week 8</span> Notifications, organizations, and project hygiene</h2>
+  <p class="focus">Control noise, understand orgs/teams at a basic level, and keep the repo tidy.</p>
+  <h3>Learning goals</h3><ul><li>Configure notification settings so the inbox is usable.</li><li>Explain owner, collaborator, and organization member at a high level.</li><li>Apply basic hygiene: descriptions, topics, archived branches, SECURITY.md or support note.</li></ul>
+  <h3>Reading</h3><h3>Notifications without burnout</h3><p>Watching every repository on All Activity will drown you. Prefer Participating and @mentions. Unsubscribe from noisy threads. Use Done in the inbox. Route emails carefully if you enable them. Mobile and desktop apps help, but settings matter more than apps.</p><h3>People and permissions</h3><p>On a personal repo, Collaborators receive access you grant. Organizations group many repos and teams with roles (read, triage, write, maintain, admin). You do not need an org for this course. If you join one at work, read their CONTRIBUTING and branch protection rules before you push.</p><h3>Hygiene checklist</h3><p>Description and topics filled. README current. License present. Default branch protected when others join. Stale branches deleted. Secrets scanned. A short SUPPORT or FAQ section reduces repeat questions. Good hygiene is kindness to future you.</p><h3>Month 2 retrospective</h3><p>By now you can track work with Issues and land changes with PRs. Month 3 adds Grok Build: an agent that can open those PRs for you. Your review skills become the safety net. Do not skip the labs ahead—the agent cannot replace your judgment.</p>
+  <div class="lab">
+    <h3>Lab 8 · Inbox zero and repo polish</h3>
+    <p class="focus">Estimated time: 55 minutes</p>
+    <h4>Prep</h4><ul><li>Practice repo plus any other repos you watch.</li></ul>
+    <h4>Steps</h4><ol><li>Open GitHub Settings → Notifications. Disable email for noise you do not need. Keep important security alerts on.</li><li>For three watched repos, set Watch to Participating or Unwatch.</li><li>Process your Notifications inbox to Done for everything older than seven days (or unsubscribe).</li><li>On the practice repo: set Description, add 2–3 Topics, confirm LICENSE exists.</li><li>Create a simple SUPPORT.md stating this is a personal learning repo and issues may be slow.</li><li>Open the Branches page. Delete any merged leftover branches.</li><li>Add a collaborator only if you have a real person to invite—otherwise skip and write how you would invite someone.</li><li>Write notes/week08.md: Month 2 retrospective, ten lines. Push via PR.</li></ol>
+    <h4>Done when</h4><ul><li>Notification settings changed deliberately.</li><li>Practice repo description, topics, and SUPPORT.md exist.</li><li>Merged branches cleaned up.</li></ul>
+  </div>
+  <h3>Exit checklist</h3><ul class="checks"><li>Inbox under control</li><li>Repo metadata polished</li><li>Month 2 retrospective written</li></ul>
+</section>
+<section class="week" id="week-9">
+  <p class="eyebrow">Month 3 · GitHub with Grok Build</p>
+  <h2><span>Week 9</span> Meet Grok Build as a GitHub teammate</h2>
+  <p class="focus">Understand what Grok Build can do to a repository—and what you must still do yourself.</p>
+  <h3>Learning goals</h3><ul><li>Name the difference between local Grok Build and cloud agents.</li><li>Connect the idea of branch + PR to agent handoffs.</li><li>Write a personal rule for what you will never let an agent merge alone.</li></ul>
+  <h3>Reading</h3><h3>Grok Build in one page</h3><p>Grok Build is a coding agent. You describe an outcome; it reads the project, edits files, runs commands, and shows a diff. On your computer it edits a local checkout. In the cloud it uses a virtual machine, pushes a branch, and opens a pull request. Either way, you remain the reviewer and the account owner.</p><h3>Why GitHub skills come first</h3><p>If you cannot read a diff or write an issue, an agent accelerates confusion. Months 1–2 gave you the vocabulary: branch, commit, PR, review, Checks. Month 3 teaches you to assign work to an agent the way you would assign work to a junior teammate: clear outcome, constraints, and a test.</p><h3>Trust boundaries</h3><p>Agents can run commands and edit many files. They can misunderstand requirements. They can expose secrets if you paste them into prompts. Never paste passwords, tokens, or private customer data into a prompt. Never approve a PR you have not read. Keep main protected when others (or agents) can push branches.</p><h3>Surfaces you may use</h3><p>Desktop Agents Window, the grok terminal, the Grok Build web app, iOS app, Slack (@Build), GitHub comments (@cursor on issues/PRs), Bitbucket (@build), Linear, and an API. This course emphasizes desktop/local plus cloud agents that open GitHub PRs. Official docs: https://docs.grok.com/build</p>
+  <div class="lab">
+    <h3>Lab 9 · Policy before power</h3>
+    <p class="focus">Estimated time: 45 minutes</p>
+    <h4>Prep</h4><ul><li>Access to Grok Build on a plan that can edit code (local or cloud).</li><li>Practice repo available.</li></ul>
+    <h4>Steps</h4><ol><li>Create docs/AGENT_POLICY.md in the practice repo with sections: Allowed tasks, Forbidden tasks, Required tests, Merge rules.</li><li>Forbidden examples to include: force-push to main, production secrets, dependency major bumps without asking.</li><li>Merge rules: Agent may open PRs; only I merge after reading Files changed.</li><li>Commit on a branch and open a PR titled Add agent policy. Merge it yourself after self-review.</li><li>In Grok Build (Ask mode or with do not edit), ask: Summarize this repository&#x27;s purpose from the README. Do not edit files.</li><li>Save the summary into notes/week09.md. Correct any mistakes manually.</li><li>Write three tasks you would give an agent next week, each with an outcome and a test command or manual check.</li></ol>
+    <h4>Done when</h4><ul><li>AGENT_POLICY.md is on main.</li><li>You received a no-edit summary from Grok Build.</li><li>Three candidate agent tasks are written.</li></ul>
+  </div>
+  <h3>Exit checklist</h3><ul class="checks"><li>Can explain local vs cloud agent handoff</li><li>Personal merge rule written</li><li>Policy file merged</li></ul>
+</section>
+<section class="week" id="week-10">
+  <p class="eyebrow">Month 3 · GitHub with Grok Build</p>
+  <h2><span>Week 10</span> Local agent loop: edit, diff, push</h2>
+  <p class="focus">Use Grok Build on your machine against a real clone, then push a branch like a human.</p>
+  <h3>Learning goals</h3><ul><li>Open the practice repo in Grok Build and complete a small docs change.</li><li>Review the diff before commit.</li><li>Push a branch and open a PR yourself (or let the agent draft the PR text).</li></ul>
+  <h3>Reading</h3><h3>Local loop steps</h3><p>Open folder → describe task → watch edits → run tests or checks → review diff → commit → push → open PR. You can ask the agent to write the commit message and PR body, but you click merge only after reading. If the agent wanders, press Stop, restore a checkpoint if needed, and restate a smaller task.</p><h3>Prompt shape for GitHub work</h3><p>Include: outcome, paths (@README.md), constraints (docs only), and verification (open the preview / run markdown link check / manual read). Say Do not open a PR if you want to commit yourself. Say Create a branch named … if you want a specific name.</p><h3>Checkpoints vs Git</h3><p>Checkpoints undo agent file changes inside the chat timeline. Git commits are the durable history you share with GitHub. Use checkpoints to recover from a bad agent turn. Use Git for anything you want to keep.</p><h3>When local is better than cloud</h3><p>Local is better for private experiments, private secrets already on your laptop (still do not paste them), and rapid back-and-forth. Cloud is better when you want an isolated VM, parallel agents, or a PR opened while your laptop sleeps. You will practice cloud soon.</p>
+  <div class="lab">
+    <h3>Lab 10 · Agent-assisted docs PR</h3>
+    <p class="focus">Estimated time: 70 minutes</p>
+    <h4>Prep</h4><ul><li>Clone practice repo open in Grok Build desktop or terminal (grok).</li><li>Clean main pulled.</li></ul>
+    <h4>Steps</h4><ol><li>Prompt: Create a branch week10-agent-docs. Add docs/setup.md with install/git clone steps for this repo. Match README tone. Do not edit unrelated files. Wait after the diff for my review.</li><li>Review the diff. Request changes if needed (too long, missing clone URL, wrong branch name).</li><li>Ask the agent to run any light check you have—or manually read docs/setup.md aloud for gaps.</li><li>Commit and push (agent may help). Open a PR with a proper description. Link AGENT_POLICY.md in the PR body as context.</li><li>Self-review Files changed. Merge with squash.</li><li>In notes/week10.md record: the exact prompt you used, what you corrected, and time spent reviewing vs generating.</li><li>Intentionally give a vague prompt once (improve the docs). Stop it quickly. Note why it went wrong.</li></ol>
+    <h4>Done when</h4><ul><li>docs/setup.md merged via PR.</li><li>You corrected at least one agent mistake (or documented that the first diff was acceptable and why).</li><li>Vague-prompt failure note exists.</li></ul>
+  </div>
+  <h3>Exit checklist</h3><ul class="checks"><li>Completed local agent → PR loop</li><li>Reviewed diff before merge</li><li>Captured prompt lessons in notes</li></ul>
+</section>
+<section class="week" id="week-11">
+  <p class="eyebrow">Month 3 · GitHub with Grok Build</p>
+  <h2><span>Week 11</span> Reviewing agent pull requests</h2>
+  <p class="focus">Treat agent PRs like junior-dev PRs: assume competence, verify everything.</p>
+  <h3>Learning goals</h3><ul><li>Use a repeatable review checklist for agent output.</li><li>Catch surprise file changes and dependency edits.</li><li>Ask the agent to fix review comments on the same branch.</li></ul>
+  <h3>Reading</h3><h3>Agent failure modes</h3><p>Common issues: editing too many files, inventing APIs, skipping tests, rewriting style inconsistently, adding dependencies you did not ask for, weakening security checks, and confident commit messages that hide incomplete work. Your job is to find these before merge.</p><h3>Review checklist</h3><p>1) Description matches diff. 2) Scope matches prompt. 3) No secrets. 4) Lockfiles only if intended. 5) Tests updated when behavior changes. 6) Dangerous paths (auth, payments, migrations) get extra care. 7) You can run the stated test plan. 8) Comments you leave are actionable.</p><h3>Closing the loop</h3><p>Paste review comments back to the agent with: Address these review threads on branch X. Do not start unrelated refactors. Push commits. Then re-review. If the agent thrashs, take over manually for the last mile.</p><h3>Recording evidence</h3><p>Save PR links and a short note of what you caught. This builds intuition faster than passive reading. In professional settings, this evidence also shows you are using AI responsibly.</p>
+  <div class="lab">
+    <h3>Lab 11 · Red-team an agent PR</h3>
+    <p class="focus">Estimated time: 75 minutes</p>
+    <h4>Prep</h4><ul><li>Willingness to reject or heavily revise an agent PR.</li></ul>
+    <h4>Steps</h4><ol><li>Ask Grok Build for a slightly larger change: Add a Markdown glossary of 15 GitHub terms in docs/glossary.md and link it from README. Create a PR branch.</li><li>Before reading comments, scan the file list. Note unexpected paths.</li><li>Perform a full review using the checklist. Leave at least two comments in the PR or in chat for the agent.</li><li>Have the agent push fixes. Confirm new commits appear on the PR.</li><li>Run your manual test plan (click links, spell-check a sample).</li><li>Either merge when satisfied or close the PR with a written reason—both outcomes are valid learning.</li><li>Create docs/REVIEW_CHECKLIST.md containing your checklist. Merge it separately if needed.</li><li>Write notes/week11.md: three defects you will always look for in agent PRs.</li></ol>
+    <h4>Done when</h4><ul><li>Checklist file exists on the repo.</li><li>You completed one full agent PR review cycle.</li><li>Notes list three recurring defect types.</li></ul>
+  </div>
+  <h3>Exit checklist</h3><ul class="checks"><li>Used a written review checklist</li><li>Agent addressed review feedback on-branch</li><li>Merged or closed with a clear reason</li></ul>
+</section>
+<section class="week" id="week-12">
+  <p class="eyebrow">Month 3 · GitHub with Grok Build</p>
+  <h2><span>Week 12</span> Teach the repo: AGENTS.md, rules, and skills</h2>
+  <p class="focus">Standing instructions beat repeating yourself in every chat.</p>
+  <h3>Learning goals</h3><ul><li>Add an AGENTS.md that states install, test, and PR expectations.</li><li>Know when to use rules vs a short policy doc.</li><li>Prompt an agent to follow the new instructions on a fresh task.</li></ul>
+  <h3>Reading</h3><h3>AGENTS.md</h3><p>AGENTS.md is a plain Markdown file at the repo root (and optionally in subfolders). Grok Build reads it so new chats inherit project norms: how to install, how to run tests, style constraints, and PR rules. Keep it short and true. Out-of-date instructions are worse than none.</p><h3>Rules and skills</h3><p>Desktop project rules (.cursor/rules/*.mdc) can always-apply or attach by file pattern. Skills package procedures the agent loads when relevant. For this course, AGENTS.md plus AGENT_POLICY.md is enough to start. Add more structure when you see the same mistake twice.</p><h3>Instructions that help GitHub workflows</h3><p>Spell out: default branch name, commit message style, squash preference, required test commands, directories not to touch, and how to name branches. Tell the agent to open draft PRs for risky work. Tell it to paste the test command output in the PR.</p><h3>Month 3 retrospective</h3><p>You can assign GitHub work to Grok Build and review it. Month 4 adds cloud kickoff from GitHub itself, CI, larger planned features, and a capstone. Keep practicing small PRs; volume builds taste.</p>
+  <div class="lab">
+    <h3>Lab 12 · AGENTS.md that changes behavior</h3>
+    <p class="focus">Estimated time: 60 minutes</p>
+    <h4>Prep</h4><ul><li>Practice repo on main.</li></ul>
+    <h4>Steps</h4><ol><li>Add AGENTS.md with: project summary, setup commands, test/verification steps for docs-only changes, branch naming weekNN-topic, squash merge preference, never commit secrets.</li><li>Merge AGENTS.md via PR.</li><li>Start a new Grok Build chat (fresh context). Prompt: Add notes/week12.md summarizing AGENTS.md in five bullets. Follow repo agent instructions. Open a branch and PR.</li><li>Verify the agent used your branch naming and mentioned verification in the PR body. If not, tighten AGENTS.md and retry once.</li><li>Ask: What instructions did you follow from AGENTS.md? Compare to the file.</li><li>Update AGENT_POLICY.md with a pointer to AGENTS.md.</li><li>Write a Month 3 retrospective in notes/month3.md and merge it.</li></ol>
+    <h4>Done when</h4><ul><li>AGENTS.md is on main.</li><li>A fresh-chat agent task followed at least one explicit instruction from it.</li><li>Month 3 retrospective merged.</li></ul>
+  </div>
+  <h3>Exit checklist</h3><ul class="checks"><li>AGENTS.md published</li><li>Fresh chat respected instructions</li><li>Month 3 retrospective done</li></ul>
+</section>
+<section class="week" id="week-13">
+  <p class="eyebrow">Month 4 · Real workflows and a capstone</p>
+  <h2><span>Week 13</span> Cloud agents and GitHub kickoff</h2>
+  <p class="focus">Start work from GitHub comments and the web so agents open PRs from an isolated machine.</p>
+  <h3>Learning goals</h3><ul><li>Explain environment, Build, and secrets at a high level.</li><li>Kick off a cloud agent with a ticket-quality prompt.</li><li>Find the branch, artifacts, and PR the agent produced.</li></ul>
+  <h3>Reading</h3><h3>Cloud agents need environments</h3><p>A cloud agent is only as good as its VM setup: repos cloned, dependencies installed, secrets available, network allowed. Admins connect GitHub/GitLab/Bitbucket/Azure DevOps. Agent-led setup can propose install scripts; you review and save. New runs start from a successful Build. Put test commands in AGENTS.md.</p><h3>Kickoff surfaces</h3><p>Desktop Cloud dropdown, Grok Build web app, iOS app, Slack @Build, GitHub @cursor on issues/PRs, Bitbucket @build, Linear @Build, API. The comment or message is the whole assignment—include outcome, constraints, and how to test. Do not paste secrets into the comment.</p><h3>Team steering</h3><p>Teammates on the same Grok Build team can open a shared run if they also have source-control access to the repo. Follow-ups use each sender&#x27;s identity for billing and MCP. Agents from shared surfaces often run as a team service account so personal secrets stay off the machine.</p><h3>If a run never starts</h3><p>Check sign-in, provider connection, write access, plan eligibility for cloud agents, and spend limits. If a secret is missing, add it in the dashboard and start a new agent—running agents do not see new secrets.</p>
+  <div class="lab">
+    <h3>Lab 13 · Cloud PR from a GitHub issue</h3>
+    <p class="focus">Estimated time: 80 minutes (plus wait time)</p>
+    <h4>Prep</h4><ul><li>Cloud agents available on your plan, or pair with someone who can start one.</li><li>If cloud is unavailable, simulate: run the same prompt locally and still open a PR—note the substitution.</li></ul>
+    <h4>Steps</h4><ol><li>Create GitHub issue: Agent task: add docs/cloud-lab.md explaining how this repo expects cloud PRs to be reviewed.</li><li>Comment a kickoff (@cursor if configured, otherwise paste into Cloud agent UI) with outcome, path, constraints (docs only), test plan, and ask for a PR.</li><li>Wait for the branch/PR. Open Files changed. Review with your checklist.</li><li>Request fixes if needed. Merge only when satisfied.</li><li>Confirm the issue closed if Fixes was used.</li><li>Save the agent run URL and PR URL in notes/week13.md.</li><li>List one environment improvement (missing tool, missing command in AGENTS.md) and implement it.</li></ol>
+    <h4>Done when</h4><ul><li>A cloud (or simulated) agent PR for the issue exists.</li><li>You reviewed and merged or rejected with notes.</li><li>One environment/instruction improvement landed.</li></ul>
+  </div>
+  <h3>Exit checklist</h3><ul class="checks"><li>Kickoff written like a ticket</li><li>Agent PR reviewed</li><li>Environment lesson captured</li></ul>
+</section>
+<section class="week" id="week-14">
+  <p class="eyebrow">Month 4 · Real workflows and a capstone</p>
+  <h2><span>Week 14</span> Checks, Actions, and agent-friendly CI</h2>
+  <p class="focus">Give agents a command that must pass before you trust the PR.</p>
+  <h3>Learning goals</h3><ul><li>Add a simple GitHub Actions workflow or document a manual check script.</li><li>Require the check on pull requests when you can.</li><li>Teach AGENTS.md to run the same check locally.</li></ul>
+  <h3>Reading</h3><h3>Why CI matters for agents</h3><p>Agents claim success easily. A red X on a PR is objective. Even a tiny workflow that verifies Markdown files exist or that a script runs gives you a gate. Expand CI as the project grows. Start small so it stays green and trusted.</p><h3>GitHub Actions basics</h3><p>Workflows live in .github/workflows/*.yml. Events like pull_request start jobs on runners. Jobs run steps: checkout, setup, run commands. Status checks appear on the PR. Branch protection can require checks before merge. You need admin rights to enforce protection; on personal practice repos you still benefit from seeing checks.</p><h3>Design checks agents can run</h3><p>Prefer deterministic commands: npm test, pytest, markdownlint, link checkers. Put the exact command in AGENTS.md. Ask agents to paste output. Avoid flaky tests; agents will thrash or ignore them.</p><h3>Security note</h3><p>Do not print secrets in CI logs. Limit token permissions on workflows. Treat third-party actions carefully; pin versions. Agents should not be allowed to silently weaken workflows—review those diffs closely.</p>
+  <div class="lab">
+    <h3>Lab 14 · Add a minimal check</h3>
+    <p class="focus">Estimated time: 75 minutes</p>
+    <h4>Prep</h4><ul><li>Practice repo with docs.</li></ul>
+    <h4>Steps</h4><ol><li>Add a script scripts/check-docs.sh (or .ps1) that fails if README.md or AGENTS.md is missing.</li><li>Add a GitHub Actions workflow on pull_request that runs the script on ubuntu-latest.</li><li>Open a PR that intentionally breaks the check (temporary). Confirm it fails. Fix and confirm it passes.</li><li>Update AGENTS.md with the exact local command to run the check.</li><li>Ask Grok Build to make a tiny docs fix and run the check. Confirm it does.</li><li>If you can, enable branch protection requiring the check; otherwise document why not.</li><li>Record the Actions run URLs in notes/week14.md.</li></ol>
+    <h4>Done when</h4><ul><li>CI runs on pull requests.</li><li>You saw both a failing and a passing run.</li><li>AGENTS.md documents the check command.</li></ul>
+  </div>
+  <h3>Exit checklist</h3><ul class="checks"><li>Minimal CI exists</li><li>Failure and pass observed</li><li>Agent instructed to run the check</li></ul>
+</section>
+<section class="week" id="week-15">
+  <p class="eyebrow">Month 4 · Real workflows and a capstone</p>
+  <h2><span>Week 15</span> Plan Mode for multi-file GitHub work</h2>
+  <p class="focus">For larger changes, approve a plan before any agent edits code.</p>
+  <h3>Learning goals</h3><ul><li>Use Plan Mode (or an explicit plan prompt) for a multi-file improvement.</li><li>Edit the plan until files, risks, and tests are specific.</li><li>Build the plan into a PR and review it as carefully as Month 3 taught.</li></ul>
+  <h3>Reading</h3><h3>When to plan</h3><p>Use a plan when multiple files change, when design choices exist, or when requirements are fuzzy. Skip plans for typos and tiny docs fixes. Planning is how you keep agents from improvising architecture.</p><h3>What a good plan contains</h3><p>Goal, non-goals, files to touch, steps, test plan, risks, and rollback idea. If the plan says update everything, reject it. If it skips tests, reject it. You can save plans in-repo under docs/plans/ for history.</p><h3>Build, then verify</h3><p>After approval, let the agent implement. If the result diverges, stop and return to the plan rather than stacking vague follow-ups. Prefer a clean second attempt over a messy pile of patches.</p><h3>Team communication</h3><p>Paste the plan into the PR body or link docs/plans/…. Reviewers should challenge the plan, not only the diff. This is how AI-assisted work stays reviewable in companies.</p>
+  <div class="lab">
+    <h3>Lab 15 · Planned improvement PR</h3>
+    <p class="focus">Estimated time: 90 minutes</p>
+    <h4>Prep</h4><ul><li>Grok Build with Plan Mode or a manual plan document.</li></ul>
+    <h4>Steps</h4><ol><li>Choose a multi-file improvement: e.g., reorganize notes/ with an index, cross-links, and README pointer.</li><li>Enter Plan Mode (Shift+Tab) or prompt: Research and write a plan in docs/plans/week15.md. Do not edit other files until I approve.</li><li>Edit the plan until specific. Approve explicitly.</li><li>Ask the agent to implement exactly the plan on branch week15-plan-build and run the Week 14 check.</li><li>Open a PR. Paste or link the plan. Review with the agent checklist.</li><li>Request changes against the plan if the diff invents extra scope.</li><li>Merge when the plan and diff agree and checks pass.</li><li>Write notes/week15.md: what the plan prevented.</li></ol>
+    <h4>Done when</h4><ul><li>A written plan existed before implementation.</li><li>The PR matched the plan closely.</li><li>Checks passed.</li></ul>
+  </div>
+  <h3>Exit checklist</h3><ul class="checks"><li>Used a plan before coding</li><li>Rejected or trimmed scope at least once if needed</li><li>Merged a multi-file PR cleanly</li></ul>
+</section>
+<section class="week" id="week-16">
+  <p class="eyebrow">Month 4 · Real workflows and a capstone</p>
+  <h2><span>Week 16</span> Capstone: ship a real contribution</h2>
+  <p class="focus">Combine GitHub basics and Grok Build into one finished, reviewed delivery.</p>
+  <h3>Learning goals</h3><ul><li>Complete an end-to-end contribution with issue → branch → agent assist → CI → review → merge.</li><li>Publish a short portfolio note with links.</li><li>Set a sustainable weekly practice habit after the course.</li></ul>
+  <h3>Reading</h3><h3>Capstone options</h3><p>Option A: Improve your practice repo into a polished learning portfolio (structure, docs, CI, policies). Option B: Make a documentation or test PR on a public open-source repo using the same discipline. Option C: At work (with permission), land a small internal docs/tooling PR with agent assistance. Pick one. Finishing beats ambition.</p><h3>Evidence of competence</h3><p>Save: issue link, PR link, CI run, review notes, and a paragraph on what the agent did versus what you did. This separation matters ethically and professionally. You are learning to supervise AI, not hide it.</p><h3>After the course</h3><p>Suggested habit: two focused sessions a week. One human-only GitHub practice (review, issues). One agent-assisted PR with strict review. Keep AGENT_POLICY.md updated when something goes wrong. Re-read Month 1 notes if you feel rusty—basics prevent outages.</p><h3>Congratulations</h3><p>If you completed the labs, you can operate GitHub without fear and use Grok Build as a teammate you supervise. That combination is the point of this textbook. Keep shipping small, reviewed changes.</p>
+  <div class="lab">
+    <h3>Lab 16 · Capstone delivery</h3>
+    <p class="focus">Estimated time: 2–4 hours across a few days</p>
+    <h4>Prep</h4><ul><li>Choose Option A, B, or C.</li><li>Schedule two calendar blocks so you actually finish.</li></ul>
+    <h4>Steps</h4><ol><li>Write a capstone issue with outcome and test plan.</li><li>Produce a plan (Plan Mode or docs/plans/capstone.md) and approve it.</li><li>Use Grok Build for implementation help on a branch. Run CI checks.</li><li>Open a PR. Perform a full agent-aware review. Invite a human reviewer if possible.</li><li>Merge only when checks pass and you understand every file.</li><li>Create PORTFOLIO.md with links and a human-vs-agent responsibility paragraph. Merge it.</li><li>Write a final retrospective: hardest lab, biggest mistake, next skill to learn.</li><li>Schedule recurring practice sessions for the next four weeks.</li></ol>
+    <h4>Done when</h4><ul><li>Capstone PR merged (or submitted upstream).</li><li>PORTFOLIO.md published with links.</li><li>Retrospective and calendar habit exist.</li></ul>
+  </div>
+  <h3>Exit checklist</h3><ul class="checks"><li>End-to-end contribution finished</li><li>Portfolio note written</li><li>Ongoing practice scheduled</li></ul>
+</section>
+  <section class="week" id="appendix">
+    <p class="eyebrow">Appendix</p>
+    <h2>Prompt card, review checklist, glossary</h2>
+    <p>See the PDF appendix for the full prompt card, agent PR review checklist, and glossary. Keep those pages beside your keyboard during Months 3–4.</p>
+  </section>
+</div></main>
+<footer><p>Original teaching material. Official Grok Build docs: <a href="https://docs.grok.com/build">docs.grok.com/build</a></p></footer>
+</body></html>
